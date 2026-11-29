@@ -1,0 +1,1372 @@
+{
+ "generated_at": "2026-11-29T14:15:33Z",
+ "previous_generated_at": null,
+ "first_run": true,
+ "feeds_total": 91,
+ "feeds_ok": 68,
+ "items_count": 90,
+ "failed_feeds": [
+  {
+   "name": "FXStreet Forex & Commodities News",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Recado do Economista",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Radar Econômico",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Cool Assessor",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Alexandre Rocha",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Finance Consultoria",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rogério Xavier – SPX [BR]",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Fed Guy (Joseph Wang)",
+   "status": "falha",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "name": "Lyn Alden",
+   "status": "falha",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "name": "Money and Macro",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CalculatedRisk Newsletter",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Brad DeLong - Grasping Reality",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Macro Compass",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Stay-At-Home Macro (SAHM)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Kyla's Newsletter",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Klement on Investing",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Prometheus Research",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Cassandra Unchained (Michael Burry)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Paul Krugman",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Chartbook (Adam Tooze)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Capital Wars (Michael Howell)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "PauloMacro",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Free Systems",
+   "status": "falha",
+   "error": "HTTP 403"
+  }
+ ],
+ "feeds": [
+  {
+   "name": "WSJ Markets",
+   "status": "ok",
+   "new_items": 2,
+   "newest_item": "2026-11-29T10:30:00Z"
+  },
+  {
+   "name": "Bloomberg Línea Brasil",
+   "status": "ok",
+   "new_items": 2,
+   "newest_item": "2026-11-29T12:01:14Z"
+  },
+  {
+   "name": "Brazil Journal",
+   "status": "ok",
+   "new_items": 5,
+   "newest_item": "2026-11-29T09:50:00Z"
+  },
+  {
+   "name": "IBGE - Agência de Notícias",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T17:32:43Z"
+  },
+  {
+   "name": "ActionForex",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-28T12:14:42Z"
+  },
+  {
+   "name": "FXStreet Forex & Commodities News",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Learn Forex Trading With Babypips.com",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T20:43:00Z"
+  },
+  {
+   "name": "Markets Feed",
+   "status": "ok",
+   "new_items": 15,
+   "newest_item": "2026-11-29T13:35:02Z"
+  },
+  {
+   "name": "Notícias | B3",
+   "status": "ok",
+   "new_items": 5,
+   "newest_item": null
+  },
+  {
+   "name": "The Record from Recorded Future News",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T14:15:00Z"
+  },
+  {
+   "name": "bellingcat",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-28T15:04:21Z"
+  },
+  {
+   "name": "USGS Significant Earthquakes, Past Week",
+   "status": "ok",
+   "new_items": 5,
+   "newest_item": "2026-11-29T14:11:44Z"
+  },
+  {
+   "name": "Krebs on Security",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-21T00:36:39Z"
+  },
+  {
+   "name": "Oilprice.com",
+   "status": "ok",
+   "new_items": 4,
+   "newest_item": "2026-11-28T22:00:00Z"
+  },
+  {
+   "name": "War on the Rocks",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T08:30:44Z"
+  },
+  {
+   "name": "gCaptain",
+   "status": "ok",
+   "new_items": 5,
+   "newest_item": "2026-11-29T01:16:14Z"
+  },
+  {
+   "name": "Alpha Architect",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T16:34:00Z"
+  },
+  {
+   "name": "Fed Board - FEDS Notes",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-25T20:45:00Z"
+  },
+  {
+   "name": "Fed Board - Working Papers (FEDS)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T21:58:00Z"
+  },
+  {
+   "name": "Quantpedia",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-17T07:15:39Z"
+  },
+  {
+   "name": "SF Fed - Economic Letter",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-10-07T17:00:00Z"
+  },
+  {
+   "name": "NY Fed - Liberty Street Economics",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T14:00:00Z"
+  },
+  {
+   "name": "NBER - Working Papers (novos)",
+   "status": "ok",
+   "new_items": 5,
+   "newest_item": null
+  },
+  {
+   "name": "Musings on Markets (Damodaran)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-19T21:21:08Z"
+  },
+  {
+   "name": "Terraço Econômico",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T19:18:22Z"
+  },
+  {
+   "name": "Recado do Economista",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Radar Econômico",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Cool Assessor",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Análise Macro",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T13:29:42Z"
+  },
+  {
+   "name": "Alexandre Rocha",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Finance Consultoria",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Rogério Xavier – SPX [BR]",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Marginal Revolution",
+   "status": "ok",
+   "new_items": 4,
+   "newest_item": "2026-11-29T13:08:18Z"
+  },
+  {
+   "name": "A Wealth of Common Sense",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T14:30:03Z"
+  },
+  {
+   "name": "Of Dollars And Data",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T12:45:40Z"
+  },
+  {
+   "name": "The Big Picture (Barry Ritholtz)",
+   "status": "ok",
+   "new_items": 2,
+   "newest_item": "2026-11-29T11:15:19Z"
+  },
+  {
+   "name": "Fed Guy (Joseph Wang)",
+   "status": "falha",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "name": "Lyn Alden",
+   "status": "falha",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "name": "Econbrowser",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-28T20:30:58Z"
+  },
+  {
+   "name": "Employ America",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-25T19:40:00Z"
+  },
+  {
+   "name": "Mott Capital",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-23T19:18:57Z"
+  },
+  {
+   "name": "Money and Macro",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CalculatedRisk Newsletter",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Capital Flows",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T02:50:50Z"
+  },
+  {
+   "name": "Brad DeLong - Grasping Reality",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Net Interest (Marc Rubinstein)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-23T15:38:25Z"
+  },
+  {
+   "name": "The Macro Compass",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Stay-At-Home Macro (SAHM)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Last Bear Standing",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-01-21T13:42:36Z"
+  },
+  {
+   "name": "Apricitas Economics",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-10-25T17:30:53Z"
+  },
+  {
+   "name": "Kyla's Newsletter",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Klement on Investing",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "The Overshoot",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-12T09:06:44Z"
+  },
+  {
+   "name": "Noahpinion",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-28T17:17:22Z"
+  },
+  {
+   "name": "Commodity Context",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T21:04:33Z"
+  },
+  {
+   "name": "Prometheus Research",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Cassandra Unchained (Michael Burry)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Paul Krugman",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Macro Ops",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-29T01:57:34Z"
+  },
+  {
+   "name": "Chartbook (Adam Tooze)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Conks (ex-Concoda)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T10:03:42Z"
+  },
+  {
+   "name": "Calafia Beach Pundit",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T00:34:57Z"
+  },
+  {
+   "name": "Doomberg",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T17:14:06Z"
+  },
+  {
+   "name": "PETITION",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T13:03:41Z"
+  },
+  {
+   "name": "Citrini Research",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-20T14:01:22Z"
+  },
+  {
+   "name": "Capital Flows and Asset Markets (Russell Clark)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T12:36:00Z"
+  },
+  {
+   "name": "HFI Research",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-28T04:00:58Z"
+  },
+  {
+   "name": "Capital Wars (Michael Howell)",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "PauloMacro",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "Bison Insights (Josh Young)",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-28T15:06:10Z"
+  },
+  {
+   "name": "TMT Breakout",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T19:37:07Z"
+  },
+  {
+   "name": "Wolf Street",
+   "status": "ok",
+   "new_items": 1,
+   "newest_item": "2026-11-29T04:22:27Z"
+  },
+  {
+   "name": "The Grumpy Economist (John Cochrane)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2024-02-05T03:12:00Z"
+  },
+  {
+   "name": "Free Systems",
+   "status": "falha",
+   "error": "HTTP 403"
+  },
+  {
+   "name": "All Articles on Seeking Alpha",
+   "status": "ok",
+   "new_items": 30,
+   "newest_item": "2026-11-29T14:08:00Z"
+  },
+  {
+   "name": "BACEN - Comunicados do Copom (decisão Selic)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-04T21:31:35Z"
+  },
+  {
+   "name": "BACEN - Relatório de Inflação",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-09-24T03:00:00Z"
+  },
+  {
+   "name": "BACEN - Atas do Copom",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-10T14:29:49Z"
+  },
+  {
+   "name": "BACEN - Relatório de Estabilidade Financeira (REF)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-10-30T03:00:00Z"
+  },
+  {
+   "name": "BACEN - Notícias",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T20:45:55Z"
+  },
+  {
+   "name": "BACEN - Notas à imprensa",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T11:32:01Z"
+  },
+  {
+   "name": "BACEN - Diário Eletrônico",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T03:00:00Z"
+  },
+  {
+   "name": "FED - FOMC / Monetary Policy (press releases)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-24T19:00:00Z"
+  },
+  {
+   "name": "FED - Press Releases (todos)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-25T20:00:00Z"
+  },
+  {
+   "name": "FED - Speeches",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-25T12:25:00Z"
+  },
+  {
+   "name": "FED - Testimony",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-07-14T12:30:00Z"
+  },
+  {
+   "name": "The Fed: DDP: Selected Interest Rates (H.15)",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-12T22:07:00Z"
+  },
+  {
+   "name": "ECB - European Central Bank",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-28T08:00:00Z"
+  },
+  {
+   "name": "Investinglive RSS Breaking News Feed",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T18:17:00Z"
+  },
+  {
+   "name": "Central bankers' speeches - english",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-26T00:00:00Z"
+  },
+  {
+   "name": "Earnings",
+   "status": "ok",
+   "new_items": 0,
+   "newest_item": "2026-11-27T21:30:00Z"
+  }
+ ],
+ "items": [
+  {
+   "published": "2026-11-29T14:11:44Z",
+   "feed": "USGS Significant Earthquakes, Past Week",
+   "category": "OSINT",
+   "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+   "summary": "PAGER - GREEN ShakeMap - V DYFI? - IV Time 2026-11-29 04:08:59 UTC 2026-11-29 04:08:59 UTC at epicenter Location 33.850°N 118.455°W Depth 12.35 km (7.67 mi)"
+  },
+  {
+   "published": "2026-11-29T14:08:43Z",
+   "feed": "USGS Significant Earthquakes, Past Week",
+   "category": "OSINT",
+   "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+   "summary": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)"
+  },
+  {
+   "published": "2026-11-29T14:08:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately",
+   "link": "https://seekingalpha.com/article/4972842-qqq-black-friday-prices-on-the-nasdaq-leverage-sold-separately?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T14:03:48Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "CGGO: Global Growth Strategy With Soft Performance, A Hold At Best",
+   "link": "https://seekingalpha.com/article/4972841-cggo-global-growth-strategy-with-soft-performance-a-hold-at-best?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T14:00:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Feast After Famine",
+   "link": "https://seekingalpha.com/article/4972825-feast-after-famine?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:46:41Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Wyndham Hotels & Resorts Can Keep Climbing Higher",
+   "link": "https://seekingalpha.com/article/4972840-wyndham-hotels-and-resorts-can-keep-climbing-higher?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:35:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+   "link": "https://www.nasdaq.com/articles/great-news-tesla-investors-and-why-its-robotaxi-service-could-hugely-scale-2027",
+   "summary": "Key PointsTesla's management has previously claimed that the release of v15 is a precondition for moving to large-scale robotaxi deployment."
+  },
+  {
+   "published": "2026-11-29T13:31:22Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Heidelberg Materials: The Bull Case Has Some Cracks",
+   "link": "https://seekingalpha.com/article/4972839-heidelberg-materials-the-bull-case-has-some-cracks?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:30:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations",
+   "link": "https://seekingalpha.com/article/4972811-microsoft-the-capex-is-turning-into-196-billion-of-cash-from-operations?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:30:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "How Huang And Trump Sparked Golden Age Of Hedged Bond Investing, An Early Look At 2027",
+   "link": "https://seekingalpha.com/article/4972624-how-huang-and-trump-sparked-golden-age-of-hedged-bond-investing-early-look-at-2027?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:29:01Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Phinia: Another Deal, Badly Needed To Create Appeal",
+   "link": "https://seekingalpha.com/article/4972838-phinia-another-deal-badly-needed-to-create-appeal?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:28:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
+   "link": "https://www.nasdaq.com/articles/disney-just-raised-its-dividend-33-heres-how-many-shares-it-now-takes-cover-your-disney",
+   "summary": "Key PointsDisney just hiked its dividend by 33% to $2.00 each year."
+  },
+  {
+   "published": "2026-11-29T13:25:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+   "link": "https://www.nasdaq.com/articles/prediction-year-end-rally-will-be-driven-these-3-artificial-intelligence-ai-stocks",
+   "summary": "Key PointsAI stocks have led the market higher in recent years, and the story is broadening beyond chips."
+  },
+  {
+   "published": "2026-11-29T13:21:54Z",
+   "feed": "USGS Significant Earthquakes, Past Week",
+   "category": "OSINT",
+   "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+   "summary": "PAGER - GREEN ShakeMap - IV Time 2026-11-28 13:15:07 UTC 2026-11-28 13:15:07 UTC at epicenter Location 53.705°N 157.993°E Depth 191.00 km (118.68 mi)"
+  },
+  {
+   "published": "2026-11-29T13:20:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
+   "link": "https://seekingalpha.com/article/4972558-option-candidates-for-dec-2026-earn-10-15-percent-annual-income-potentially?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:13:46Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "SLB: The Market Is Missing The Bigger Picture",
+   "link": "https://seekingalpha.com/article/4972837-slb-the-market-is-missing-the-bigger-picture?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:13:11Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business",
+   "link": "https://seekingalpha.com/article/4972836-intuit-great-valuation-mailchimp-sale-refocuses-business?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T13:11:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "I Predicted the S&P 500 Correction. Here’s What I Think Comes Next.",
+   "link": "https://www.nasdaq.com/articles/i-predicted-sp-500-correction-heres-what-i-think-comes-next",
+   "summary": "Key PointsLast year, I predicted a market correction in \"late 2026.\""
+  },
+  {
+   "published": "2026-11-29T13:08:18Z",
+   "feed": "Marginal Revolution",
+   "category": "Substacks Global",
+   "title": "Mike Love, RIP",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
+   "summary": "The post Mike Love, RIP appeared first on Marginal REVOLUTION ."
+  },
+  {
+   "published": "2026-11-29T13:05:00Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030",
+   "link": "https://www.nasdaq.com/articles/prediction-heres-what-1000-invested-nvidia-could-be-worth-2030",
+   "summary": "Key PointsJensen Huang's return has led to a sharp rise in Nvidia's stock price. But shares still trade at a significant discount to previous highs."
+  },
+  {
+   "published": "2026-11-29T13:00:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Berkshire Hathaway’s Greg Abel Spent $2.4 Billion Buying 4 Stocks Last Quarter. Here’s the Best of the Bunch.",
+   "link": "https://www.nasdaq.com/articles/berkshire-hathaways-greg-abel-spent-24-billion-buying-4-stocks-last-quarter-heres-best",
+   "summary": "Key PointsGreg Abel has worked to deploy Berkshire's capital, but the company still holds $352 billion in cash."
+  },
+  {
+   "published": "2026-11-29T12:58:34Z",
+   "feed": "USGS Significant Earthquakes, Past Week",
+   "category": "OSINT",
+   "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+   "summary": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.852°N 118.470°W Depth 12.75 km (7.92 mi)"
+  },
+  {
+   "published": "2026-11-29T12:50:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway",
+   "link": "https://www.nasdaq.com/articles/stock-market-fear-index-sending-clear-signal-investors-pain-might-not-be-over-buy-anyway",
+   "summary": "Key PointsThe CBOE Volatility Index recently closed above 30 for the first time since March."
+  },
+  {
+   "published": "2026-11-29T12:34:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Trump's Rescheduling Push Won't Save Canopy Growth. Europe Might.",
+   "link": "https://www.nasdaq.com/articles/trumps-rescheduling-push-wont-save-canopy-growth-europe-might",
+   "summary": "Key PointsMarijuana was recently moved to a Schedule III drug, making it easier for companies to do research."
+  },
+  {
+   "published": "2026-11-29T12:30:33Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "This Feels Like 2018 All Over Again",
+   "link": "https://seekingalpha.com/article/4972829-this-feels-like-2018-all-over-again?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T12:30:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Tax-Loss Season Is A Potential Trap For These Stocks - I'm Buying",
+   "link": "https://seekingalpha.com/article/4972275-tax-loss-season-potential-trap-for-these-stocks-i-am-buying?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T12:27:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
+   "link": "https://www.nasdaq.com/articles/once-upon-time-google-helped-create-spacex-starlink-googles-next-move-use-blue-origin-put",
+   "summary": "Key PointsIn 2015, Google helped get SpaceX Starlink off the ground with a $1 billion investment."
+  },
+  {
+   "published": "2026-11-29T12:25:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
+   "link": "https://www.nasdaq.com/articles/should-you-buy-sentinelone-stock-dec-3-palo-alto-networks-just-gave-you-big-hint",
+   "summary": "Key PointsBusinesses need a unified cybersecurity platform to defend against the modern threats posed by artificial intelligence (AI)."
+  },
+  {
+   "published": "2026-11-29T12:10:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "2 Reasons I Dislike the Idea of Claiming Social Security at 62, and What Might Change My Mind",
+   "link": "https://www.nasdaq.com/articles/2-reasons-i-dislike-idea-claiming-social-security-62-and-what-might-change-my-mind",
+   "summary": "Key PointsClaiming at 62 reduces your checks by 30%."
+  },
+  {
+   "published": "2026-11-29T12:05:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Proven 9-10% Yields To Supercharge Your Early Retirement",
+   "link": "https://seekingalpha.com/article/4972827-proven-9-10-percent-yields-to-supercharge-your-early-retirement?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T12:04:15Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Unilever: Strong Emerging Market Growth And A Potential Developed Market Recovery Make It A Buy",
+   "link": "https://seekingalpha.com/article/4972834-unilever-stock-strong-emerging-market-growth-and-potential-developed-market-recovery-make-it-buy?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T12:03:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
+   "link": "https://www.nasdaq.com/articles/procter-gamble-plans-return-15-billion-shareholders-fiscal-2027",
+   "summary": "Key PointsProcter & Gamble's profits and free cash flow easily cover its dividends and share buybacks."
+  },
+  {
+   "published": "2026-11-29T12:01:14Z",
+   "feed": "Bloomberg Línea Brasil",
+   "category": "Notícias Brasil",
+   "title": "Incorporadora do Equador leva a Miami imóveis de ‘luxo acessível’ e mira brasileiros",
+   "link": "https://www.bloomberglinea.com.br/estilo-de-vida/incorporadora-do-equador-leva-a-miami-imoveis-de-luxo-acessivel-e-mira-brasileiros/",
+   "summary": "Uribe Schwarzkopf, conhecida por levar BIG, Jean Nouvel e Moshe Safdie a Quito, faz em Wynwood seu primeiro projeto fora do Equador; unidades custam de US$ 373 mil a US$ 1,4 milhão, e brasileiros respondem por 10 das 40 vendas e reservas até agora, segundo a empresa"
+  },
+  {
+   "published": "2026-11-29T11:56:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+   "link": "https://www.nasdaq.com/articles/stock-market-doing-something-only-3rd-time-156-years-and-history-makes-it-clear-what-comes",
+   "summary": "Key PointsThe artificial intelligence (AI) infrastructure build-out, among other factors, has propelled the Dow Jones Industrial Average, S&P 500, and Nasdaq Composite to all-time highs in 2026."
+  },
+  {
+   "published": "2026-11-29T11:41:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value Stock",
+   "link": "https://www.nasdaq.com/articles/if-i-were-building-portfolio-scratch-10000-id-anchor-it-unassuming-value-stock-0",
+   "summary": "Key PointsConstellation's stock has fallen hard, but its beer brands are still winning market share."
+  },
+  {
+   "published": "2026-11-29T11:26:14Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible",
+   "link": "https://seekingalpha.com/article/4972832-newmont-stock-financial-improvement-continues-as-managements-upside-strategy-iincreasingly-credible?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T11:25:02Z",
+   "feed": "Markets Feed",
+   "category": "EXCHANGE",
+   "title": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
+   "link": "https://www.nasdaq.com/articles/heres-how-many-pepsico-shares-youd-need-1000-year-dividends",
+   "summary": "Key PointsPepsiCo has boosted its dividend payout for 54 straight years."
+  },
+  {
+   "published": "2026-11-29T11:15:19Z",
+   "feed": "The Big Picture (Barry Ritholtz)",
+   "category": "Substacks Global",
+   "title": "10 Sunday Reads",
+   "link": "https://ritholtz.com/2026/11/10-sunday-reads-255/",
+   "summary": "Avert your eyes! My Sunday morning look at incompetence, corruption, and policy failures: ​• Gold Has Plunged 36%. What’s the Point of Owning It?: Jack Hough: gold recently fetched $3,600 an ounce, down 18% this year and 36% from its January intraday peak above $5,600. It has tanked right along with tech stocks this fall,… Read More The post 10 Sunday Reads appeared first on The Big Picture ."
+  },
+  {
+   "published": "2026-11-29T11:14:32Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race",
+   "link": "https://seekingalpha.com/article/4972831-oric-pharmaceuticals-stock-running-nubeqa-playbook-in-prc2-race?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T11:10:50Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Wall Street Week Ahead",
+   "link": "https://seekingalpha.com/article/4972835-wall-street-week-ahead?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T11:00:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "December 2026 Monthly",
+   "link": "https://seekingalpha.com/article/4972833-december-2026-monthly?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T10:30:00Z",
+   "feed": "WSJ Markets",
+   "category": "Notícias Global",
+   "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+   "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+   "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that."
+  },
+  {
+   "published": "2026-11-29T10:30:00Z",
+   "feed": "WSJ Markets",
+   "category": "Notícias Global",
+   "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+   "link": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+   "summary": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do."
+  },
+  {
+   "published": "2026-11-29T10:15:24Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "EOG Resources: Still A Solid Growth And Income Idea",
+   "link": "https://seekingalpha.com/article/4972828-eog-resources-still-solid-growth-income-idea?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T10:00:33Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "A Successful Retest Of The Correction Low",
+   "link": "https://seekingalpha.com/article/4972826-a-successful-retest-of-correction-low?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T09:50:04Z",
+   "feed": "USGS Significant Earthquakes, Past Week",
+   "category": "OSINT",
+   "title": "M 4.0 - 10 km WSW of Point MacKenzie, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xnvqjt",
+   "summary": "PAGER - GREEN ShakeMap - III DYFI? - IV Time 2026-11-28 06:11:42 UTC 2026-11-28 06:11:42 UTC at epicenter Location 61.333°N 150.163°W Depth 39.50 km (24.54 mi)"
+  },
+  {
+   "published": "2026-11-29T09:50:00Z",
+   "feed": "Brazil Journal",
+   "category": "Notícias Brasil",
+   "title": "OPINIÃO. Resgatando Fernando Henrique e seu lugar na História",
+   "link": "https://braziljournal.com/opiniao-resgatando-fernando-henrique-e-seu-lugar-na-historia",
+   "summary": "Em 20 de janeiro de 1993, ao entrar pela primeira vez no Salão Oval como presidente, Bill Clinton encontrou sobre a mesa um bilhete manuscrito. Era de George H. W. Bush, o homem que ele acabara de derrotar. Bush desejava sorte ao sucessor, pedia que não se deixasse abater pelos críticos e terminava afirmando que o sucesso de Clinton seria o sucesso do país. Estaria torcendo por ele."
+  },
+  {
+   "published": "2026-11-29T09:50:00Z",
+   "feed": "Brazil Journal",
+   "category": "Notícias Brasil",
+   "title": "Em ‘Rather’, a carreira de um totem do telejornalismo americano",
+   "link": "https://braziljournal.com/em-rather-a-carreira-de-um-totem-do-telejornalismo-americano",
+   "summary": "Lugar de repórter é na rua, reza a máxima do jornalismo. Para Dan Rather, o icônico repórter e âncora que ao longo de décadas foi uma das figuras mais combativas e influentes do telejornalismo nos EUA, essa sempre foi uma premissa lapidar de seu exercício da profissão."
+  },
+  {
+   "published": "2026-11-29T09:50:00Z",
+   "feed": "Brazil Journal",
+   "category": "Notícias Brasil",
+   "title": "OPINIÃO. Para além da maioridade penal: reformas simples e necessárias",
+   "link": "https://braziljournal.com/opiniao-para-alem-da-maioridade-penal-reformas-simples-e-necessarias",
+   "summary": "A sala de audiências é fria, e os 19º C impostos pelo ar condicionado central do Fórum contrastam com os 40º lá fora. Vitinho, um adolescente de 15 anos, está ao lado de seu defensor, encarando o juiz e o promotor. A mãe, dona Mariluce, sentada no fundo, segura a bolsa no colo como quem segura a si mesma."
+  },
+  {
+   "published": "2026-11-29T06:30:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Northern Multi-Manager Global Listed Infrastructure Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4972823-northern-multi-manager-global-listed-infrastructure-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T06:21:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Brown Advisory Global Value Select Strategy Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4972822-brown-advisory-global-value-select-strategy-q3-2026-commentary?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T06:05:34Z",
+   "feed": "Marginal Revolution",
+   "category": "Substacks Global",
+   "title": "Can America grow its way out of debt?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+   "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […] The post Can America grow its way out of debt? appeared first…"
+  },
+  {
+   "published": "2026-11-29T05:26:59Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "BW LPG Is Selling Ships While Freight Rates Are Still Booming",
+   "link": "https://seekingalpha.com/article/4972821-bw-lpg-stock-selling-ships-while-freight-rates-still-booming?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T05:09:09Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Runway Growth Finance: Overall, Hold. Risk Inclined, Buy.",
+   "link": "https://seekingalpha.com/article/4972820-runway-growth-bdc-overall-hold-risk-inclined-buy?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T05:00:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Politics And The Markets 11/29/26",
+   "link": "https://seekingalpha.com/article/4960838-politics-and-the-markets-112926?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T04:58:20Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Honeywell Aerospace: Healthy Backlog, Easing Supply Constraints And An Attractive Valuation",
+   "link": "https://seekingalpha.com/article/4972819-honeywell-aerospace-stock-healthy-backlog-easing-supply-constraints-and-attractive-valuation?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T04:56:00Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Impax Core Bond Fund Q3 2026 Commentary",
+   "link": "https://seekingalpha.com/article/4972818-impax-core-bond-fund-q3-2026-commentary?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T04:54:49Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Johnson & Johnson: Here's How High The P/E Has Climbed",
+   "link": "https://seekingalpha.com/article/4972817-johnson-and-johnson-heres-how-high-the-pe-has-climbed?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T04:42:32Z",
+   "feed": "All Articles on Seeking Alpha",
+   "category": "Sem pasta",
+   "title": "Kestra Medical: A Rental Annuity Hiding Inside A Device Company",
+   "link": "https://seekingalpha.com/article/4972816-kestra-medical-a-rental-annuity-hiding-inside-a-device-company?source=feed_all_articles",
+   "summary": ""
+  },
+  {
+   "published": "2026-11-29T04:22:27Z",
+   "feed": "Wolf Street",
+   "category": "Substacks Global",
+   "title": "The Fed’s Balance Sheet under Burns, Miller, Volcker, Greenspan, and the Bloated Mess Warsh now Faces",
+   "link": "https://wolfstreet.com/2026/11/28/the-feds-balance-sheet-under-burns-miller-volcker-greenspan-and-the-bloated-mess-warsh-now-faces/",
+   "summary": "Warsh’s taskforce on the balance sheet will release its recommendations soon for a “good family fight” at the FOMC and possibly some big changes."
+  },
+  {
+   "published": "2026-11-29T03:25:00Z",
+   "feed": "Brazil Journal",
+   "category": "Notícias Brasil",
+   "title": "A “greve das cores” que causou uma virada estética",
+   "link": "https://braziljournal.com/a-greve-das-cores-que-causou-uma-virada-estetica",
+   "summary": "O Brasil já viveu todo tipo de planos e medidas econômicas – mas raramente uma delas atingiu a produção artística tão direta e profundamente quanto o que aconteceu entre 1953/54. Naquela época – um período traumático para o País que culminaria com o suicídio de Getúlio Vargas em agosto de 1954 – o Brasil vivia uma crise cambial e, para administrar a escassez de dólares, Vargas aumentou as…"
+  },
+  {
+   "published": "2026-11-29T03:25:00Z",
+   "feed": "Brazil Journal",
+   "category": "Notícias Brasil",
+   "title": "A matemática da vida – e as provas que ninguém entende",
+   "link": "https://braziljournal.com/a-matematica-da-vida-e-as-provas-que-ninguem-entende",
+   "summary": "CAMPINA GRANDE – Numa noite de sexta-feira, levei meus três filhos para ver a inauguração da iluminação de Natal no Parque do Açude Novo, aqui em minha cidade. Enquanto a gente admirava as luzes, comprei pipoca de seu Pedrosa, um vendedor que empurrava o carrinho no meio da multidão. Ele encheu os três sacos, apontou o QR code colado no vidro e esperou o celular apitar antes de agradecer."
+  },
+  {
+   "published": "2026-11-29T01:57:34Z",
+   "feed": "Macro Ops",
+   "category": "Substacks Global",
+   "title": "To Strive Without Trying",
+   "link": "https://macro-ops.com/to-strive-without-trying/?utm_source=rss&utm_medium=rss&utm_campaign=to-strive-without-trying",
+   "summary": "A mentor recently asked what was on my mind as I step into an opportunity that feels larger than who I am today. I answered with three tensions: How to strive without trying. How to pursue without hurry. How to focus without narrowing. His reply was a lesson I keep relearning: “There is a tension […] The post To Strive Without Trying appeared first on Macro Ops: Unparalleled Investing Research ."
+  },
+  {
+   "published": "2026-11-29T01:16:14Z",
+   "feed": "gCaptain",
+   "category": "Geop. Energy",
+   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+   "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep..."
+  },
+  {
+   "published": "2026-11-29T00:58:27Z",
+   "feed": "gCaptain",
+   "category": "Geop. Energy",
+   "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+   "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+   "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as..."
+  },
+  {
+   "published": "2026-11-28T22:00:00Z",
+   "feed": "Oilprice.com",
+   "category": "Geop. Energy",
+   "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+   "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+   "summary": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability, researchers have warned. Soaring power demand contrasts with a deficit in power transmission…"
+  },
+  {
+   "published": "2026-11-28T20:30:58Z",
+   "feed": "Econbrowser",
+   "category": "Substacks Global",
+   "title": "What Do We Know about Lead Deposition in Iowa",
+   "link": "https://econbrowser.com/archives/2026/11/what-do-we-know-about-lead-deposition",
+   "summary": "Actually, not much definitively. From EPA, 2pm CT: Source: EPA, accessed 28 Nov 26, 2pm CT."
+  },
+  {
+   "published": "2026-11-28T20:00:00Z",
+   "feed": "Oilprice.com",
+   "category": "Geop. Energy",
+   "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+   "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+   "summary": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration auctioned the country’s first deep-sea mining leases in federal waters, despite a court ruling that the…"
+  },
+  {
+   "published": "2026-11-28T19:24:06Z",
+   "feed": "Marginal Revolution",
+   "category": "Substacks Global",
+   "title": "Can a Language Model Write Like an Economist?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+   "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can…"
+  },
+  {
+   "published": "2026-11-28T18:58:11Z",
+   "feed": "gCaptain",
+   "category": "Geop. Energy",
+   "title": "Ukraine’s Attack On Russian Ship Was Not Coordinated With Partners",
+   "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
+   "summary": "KYIV, Nov 28 (Reuters) – President Volodymyr Zelenskiy said that Ukraine’s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said..."
+  },
+  {
+   "published": "2026-11-28T18:00:00Z",
+   "feed": "Oilprice.com",
+   "category": "Geop. Energy",
+   "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+   "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+   "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year. The move comes in anticipation of…"
+  },
+  {
+   "published": "2026-11-28T17:17:22Z",
+   "feed": "Noahpinion",
+   "category": "Substacks Global",
+   "title": "It’s now or never for permitting reform in Congress",
+   "link": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
+   "summary": "A guest post by Alec Stapp of the Institute for Progress"
+  },
+  {
+   "published": "2026-11-28T17:00:54Z",
+   "feed": "The Big Picture (Barry Ritholtz)",
+   "category": "Substacks Global",
+   "title": "MiB: Holly MacDonald, Bessemer Trust CEO",
+   "link": "https://ritholtz.com/2026/11/mib-holly-macdonald/",
+   "summary": "﻿ This week, I speak with Holly MacDonald, Chief Executive Officer of Bessemer Trust, the privately owned multifamily office founded in 1907 by Carnegie Steel co-founder Henry Phipps. Bessemer reported $298 billion in assets under supervision at the end of 2025, serving roughly 3,000 client families and acting as fiduciary for about 15,000 trusts.… Read More The post MiB: Holly MacDonald,…"
+  },
+  {
+   "published": "2026-11-28T16:33:51Z",
+   "feed": "Bloomberg Línea Brasil",
+   "category": "Notícias Brasil",
+   "title": "Empresa brasileira aposta em produção local para liderar mercado de autopropelidos",
+   "link": "https://www.bloomberglinea.com.br/negocios/empresa-brasileira-aposta-em-producao-local-para-liderar-mercado-de-autopropelidos/",
+   "summary": "Com plano de atingir 150 lojas até dezembro deste ano, a Motochefe projeta faturamento de R$ 500 milhões para 2026"
+  },
+  {
+   "published": "2026-11-28T16:00:00Z",
+   "feed": "Oilprice.com",
+   "category": "Geop. Energy",
+   "title": "New York Bets $228 Million on the Future of Offshore Wind",
+   "link": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+   "summary": "New York plans to invest in its port infrastructure as part of long-term plans to develop offshore wind. Preparing the region’s ports will help facilitate offshore wind activities in the future. In November, New York’s Governor Kathy Hochul announced that the state would be investing more than $228 million in five projects to strengthen maritime infrastructure. Improvements to New York’s ports…"
+  },
+  {
+   "published": "2026-11-28T15:29:06Z",
+   "feed": "Marginal Revolution",
+   "category": "Substacks Global",
+   "title": "Saturday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
+   "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living…"
+  },
+  {
+   "published": "2026-11-28T15:12:48Z",
+   "feed": "gCaptain",
+   "category": "Geop. Energy",
+   "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+   "link": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+   "summary": "Nov 28 (Reuters) – Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday. ..."
+  },
+  {
+   "published": "2026-11-28T15:06:10Z",
+   "feed": "Bison Insights (Josh Young)",
+   "category": "Substacks Global",
+   "title": "This Week in Oil",
+   "link": "https://www.bisoninsights.info/p/this-week-in-oil-475",
+   "summary": "Happy Thanksgiving!"
+  },
+  {
+   "published": "2026-11-28T15:04:21Z",
+   "feed": "bellingcat",
+   "category": "OSINT",
+   "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+   "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
+   "summary": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the same kit aircraft, authorities have said. Bellingcat […] The post Kinahan Cartel-Linked Pilot Flew Cocaine From South…"
+  },
+  {
+   "published": "2026-11-28T14:58:06Z",
+   "feed": "gCaptain",
+   "category": "Geop. Energy",
+   "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+   "link": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
+   "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback..."
+  },
+  {
+   "published": null,
+   "feed": "Notícias | B3",
+   "category": "EXCHANGE",
+   "title": "27/11/2026Leilões Consórcio SJP Inteligente vence leilão na B3 de iluminação de São José dos Pinhais (PR)",
+   "link": "https://www.b3.com.br/pt_br/noticias/consorcio-sjp-inteligente-vence-leilao-na-b3-da-concessao-de-iluminacao-publica-de-sao-jose-dos-pinhais-pr.htm",
+   "summary": "27/11/2026 Leilões Consórcio SJP Inteligente vence leilão na B3 de iluminação de São José dos Pinhais (PR)"
+  },
+  {
+   "published": null,
+   "feed": "Notícias | B3",
+   "category": "EXCHANGE",
+   "title": "27/11/2026Tecnologia Bolsa e seis instituições financeiras se unem para criar stablecoin em reais",
+   "link": "https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm",
+   "summary": "27/11/2026 Tecnologia Bolsa e seis instituições financeiras se unem para criar stablecoin em reais"
+  },
+  {
+   "published": null,
+   "feed": "Notícias | B3",
+   "category": "EXCHANGE",
+   "title": "26/11/2026Produtos Negociação de ETFs quase triplica em outubro e bate recorde de R$ 419 bilhões no ano na B3",
+   "link": "https://www.b3.com.br/pt_br/noticias/negociacao-de-etfs-quase-triplica-em-outubro-e-bate-recorde-de-r-419-bilhoes-no-ano-na-b3.htm",
+   "summary": "26/11/2026 Produtos Negociação de ETFs quase triplica em outubro e bate recorde de R$ 419 bilhões no ano na B3"
+  },
+  {
+   "published": null,
+   "feed": "Notícias | B3",
+   "category": "EXCHANGE",
+   "title": "26/11/2026Black Friday Trillia combina dados e IA para tornar campanhas mais direcionadas",
+   "link": "https://www.b3.com.br/pt_br/noticias/trillia-combina-dados-e-ia-para-tornar-campanhas-de-black-friday-mais-direcionadas.htm",
+   "summary": "26/11/2026 Black Friday Trillia combina dados e IA para tornar campanhas mais direcionadas"
+  },
+  {
+   "published": null,
+   "feed": "Notícias | B3",
+   "category": "EXCHANGE",
+   "title": "26/11/2026Pessoa Física Mulheres ampliam presença na renda variável e começam investindo 50% mais que os homens",
+   "link": "https://www.b3.com.br/pt_br/noticias/mulheres-ampliam-presenca-na-renda-variavel-e-comecam-investindo-50-mais-que-os-homens.htm",
+   "summary": "26/11/2026 Pessoa Física Mulheres ampliam presença na renda variável e começam investindo 50% mais que os homens"
+  },
+  {
+   "published": null,
+   "feed": "NBER - Working Papers (novos)",
+   "category": "Acadêmicos",
+   "title": "Designing Low Emission Zones: Theory and Evidence -- by Nano Barahona, Natalia Fabra, Imelda, Juan-Pablo Montero",
+   "link": "https://www.nber.org/papers/w36037#fromrss",
+   "summary": "Low Emission Zones (LEZs), which exclude polluting vehicles from parts of a city, are spreading. Yet how their design affects welfare is poorly understood. Unlike price instruments, LEZs ration access inefficiently, imposing costs on inframarginal drivers of restricted vehicles. In our model, welfare is quasi-convex in LEZ size, yielding bang-bang principles: LEZs should be as large as possible…"
+  },
+  {
+   "published": null,
+   "feed": "NBER - Working Papers (novos)",
+   "category": "Acadêmicos",
+   "title": "Five Facts About Stablecoins -- by Lin William Cong, Gordon Y. Liao, Eswar S. Prasad, Tony Zhang",
+   "link": "https://www.nber.org/papers/w36038#fromrss",
+   "summary": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread…"
+  },
+  {
+   "published": null,
+   "feed": "NBER - Working Papers (novos)",
+   "category": "Acadêmicos",
+   "title": "Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing -- by Murillo Campello, Guilherme Junqueira",
+   "link": "https://www.nber.org/papers/w36039#fromrss",
+   "summary": "Can tax subsidies expand the geographic reach of startup investing? Despite decades of growth, venture capital (VC) remains concentrated in a handful of metropolitan areas, leaving most of the country with limited access to startup financing. We study the 2009–2010 enhancement of the Qualified Small Business Stock (QSBS) program, which eliminated federal capital gains taxes on investments in…"
+  },
+  {
+   "published": null,
+   "feed": "NBER - Working Papers (novos)",
+   "category": "Acadêmicos",
+   "title": "The Emergence of a National Capital Market,1870–1940 -- by Pawel Janas",
+   "link": "https://www.nber.org/papers/w36040#fromrss",
+   "summary": "This article documents the integration of the American capital market with the first long-run, geolocated, firm-level record of the asset holdings of large institutional investors: over 100,000 holdings of life insurers, 1870–1940. Between 1880 and 1890 the mean distance of insurers’ bonds from home more than doubled and their home-state share fell from over half to under a quarter. The shift…"
+  },
+  {
+   "published": null,
+   "feed": "NBER - Working Papers (novos)",
+   "category": "Acadêmicos",
+   "title": "Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine -- by Sarah Eichmeyer, Aljoscha Janssen, Jonathan Zhang",
+   "link": "https://www.nber.org/papers/w36041#fromrss",
+   "summary": "Does treating addiction improve economic circumstances as well as health? Using two decades of Veterans Health Administration records on over 140,000 patients with opioid use disorder and consumer credit data, we exploit staggered facility-level buprenorphine adoption and quasi-random emergency physician assignment. A five-percentage-point increase in the share of clinicians with buprenorphine…"
+  }
+ ]
+}
