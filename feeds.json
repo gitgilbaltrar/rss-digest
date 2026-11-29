@@ -1,0 +1,457 @@
+[
+  {
+    "category": "Notícias Global",
+    "name": "WSJ Markets",
+    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+  },
+  {
+    "category": "Notícias Brasil",
+    "name": "Bloomberg Línea Brasil",
+    "url": "https://www.bloomberglinea.com.br/arc/outboundfeeds/rss.xml"
+  },
+  {
+    "category": "Notícias Brasil",
+    "name": "Brazil Journal",
+    "url": "https://braziljournal.com/rss"
+  },
+  {
+    "category": "Notícias Brasil",
+    "name": "IBGE - Agência de Notícias",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-rss"
+  },
+  {
+    "category": "FX",
+    "name": "ActionForex",
+    "url": "https://www.actionforex.com/feed/"
+  },
+  {
+    "category": "FX",
+    "name": "FXStreet Forex & Commodities News",
+    "url": "https://www.fxstreet.com/rss/news"
+  },
+  {
+    "category": "FX",
+    "name": "Learn Forex Trading With Babypips.com",
+    "url": "https://www.babypips.com/feed.rss"
+  },
+  {
+    "category": "EXCHANGE",
+    "name": "Markets Feed",
+    "url": "https://www.nasdaq.com/feed/rssoutbound?category=Markets"
+  },
+  {
+    "category": "EXCHANGE",
+    "name": "Notícias | B3",
+    "url": "https://rss-bridge.org/bridge01/?action=display&bridge=CssSelectorBridge&home_page=https%3A%2F%2Fwww.b3.com.br%2Fpt_br%2Fnoticias%2F&url_selector=a%23link-noticia&limit=15&format=Atom"
+  },
+  {
+    "category": "OSINT",
+    "name": "The Record from Recorded Future News",
+    "url": "https://therecord.media/feed"
+  },
+  {
+    "category": "OSINT",
+    "name": "bellingcat",
+    "url": "https://www.bellingcat.com/feed/"
+  },
+  {
+    "category": "OSINT",
+    "name": "USGS Significant Earthquakes, Past Week",
+    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
+  },
+  {
+    "category": "OSINT",
+    "name": "Krebs on Security",
+    "url": "https://krebsonsecurity.com/feed/"
+  },
+  {
+    "category": "Geop. Energy",
+    "name": "Oilprice.com",
+    "url": "https://oilprice.com/rss/main"
+  },
+  {
+    "category": "Geop. Energy",
+    "name": "War on the Rocks",
+    "url": "https://warontherocks.com/feed/"
+  },
+  {
+    "category": "Geop. Energy",
+    "name": "gCaptain",
+    "url": "https://gcaptain.com/feed/"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "Alpha Architect",
+    "url": "https://alphaarchitect.com/feed/"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "Fed Board - FEDS Notes",
+    "url": "https://www.federalreserve.gov/feeds/feds_notes.xml"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "Fed Board - Working Papers (FEDS)",
+    "url": "https://www.federalreserve.gov/feeds/working_papers.xml"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "Quantpedia",
+    "url": "https://quantpedia.com/feed/"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "SF Fed - Economic Letter",
+    "url": "https://www.frbsf.org/feed/?post_type=economic_letter"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "NY Fed - Liberty Street Economics",
+    "url": "https://libertystreeteconomics.newyorkfed.org/feed"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "NBER - Working Papers (novos)",
+    "url": "https://www.nber.org/rss/new.xml"
+  },
+  {
+    "category": "Acadêmicos",
+    "name": "Musings on Markets (Damodaran)",
+    "url": "https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Terraço Econômico",
+    "url": "https://terracoeconomico.com.br/feed/"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Recado do Economista",
+    "url": "https://martinkirsten.substack.com/feed"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Radar Econômico",
+    "url": "https://radareconomico.substack.com/feed"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "The Cool Assessor",
+    "url": "https://coolassessor.substack.com/feed"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Análise Macro",
+    "url": "https://analisemacro.com.br/feed/"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Alexandre Rocha",
+    "url": "https://alexandrerochadossantos.substack.com/feed"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Finance Consultoria",
+    "url": "https://financeconsultoria.substack.com/feed"
+  },
+  {
+    "category": "Substacks Brasil",
+    "name": "Rogério Xavier – SPX [BR]",
+    "url": "https://rogerioxavierspx.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Marginal Revolution",
+    "url": "https://marginalrevolution.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "A Wealth of Common Sense",
+    "url": "https://awealthofcommonsense.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Of Dollars And Data",
+    "url": "https://ofdollarsanddata.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "The Big Picture (Barry Ritholtz)",
+    "url": "https://ritholtz.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Fed Guy (Joseph Wang)",
+    "url": "https://fedguy.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Lyn Alden",
+    "url": "https://www.lynalden.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Econbrowser",
+    "url": "https://econbrowser.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Employ America",
+    "url": "https://www.employamerica.org/rss/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Mott Capital",
+    "url": "https://mottcapitalmanagement.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Money and Macro",
+    "url": "https://moneymacro.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "CalculatedRisk Newsletter",
+    "url": "https://calculatedrisk.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Capital Flows",
+    "url": "https://www.capitalflowsresearch.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Brad DeLong - Grasping Reality",
+    "url": "https://braddelong.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Net Interest (Marc Rubinstein)",
+    "url": "https://www.netinterest.co/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "The Macro Compass",
+    "url": "https://themacrocompass.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Stay-At-Home Macro (SAHM)",
+    "url": "https://stayathomemacro.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "The Last Bear Standing",
+    "url": "https://www.thelastbearstanding.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Apricitas Economics",
+    "url": "https://www.apricitas.io/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Kyla's Newsletter",
+    "url": "https://kyla.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Klement on Investing",
+    "url": "https://klementoninvesting.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "The Overshoot",
+    "url": "https://theovershoot.co/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Noahpinion",
+    "url": "https://www.noahpinion.blog/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Commodity Context",
+    "url": "https://www.commoditycontext.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Prometheus Research",
+    "url": "https://prometheusresearch.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Cassandra Unchained (Michael Burry)",
+    "url": "https://michaeljburry.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Paul Krugman",
+    "url": "https://paulkrugman.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Macro Ops",
+    "url": "https://macro-ops.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Chartbook (Adam Tooze)",
+    "url": "https://adamtooze.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Conks (ex-Concoda)",
+    "url": "https://www.conks.plumbing/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Calafia Beach Pundit",
+    "url": "https://scottgrannis.blogspot.com/feeds/posts/default?alt=rss"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Doomberg",
+    "url": "https://newsletter.doomberg.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "PETITION",
+    "url": "https://www.petition11.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Citrini Research",
+    "url": "https://www.citriniresearch.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Capital Flows and Asset Markets (Russell Clark)",
+    "url": "https://www.russell-clark.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "HFI Research",
+    "url": "https://www.hfir.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Capital Wars (Michael Howell)",
+    "url": "https://capitalwars.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "PauloMacro",
+    "url": "https://paulomacro.substack.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Bison Insights (Josh Young)",
+    "url": "https://www.bisoninsights.info/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "TMT Breakout",
+    "url": "https://www.tmtbreakout.com/feed"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Wolf Street",
+    "url": "https://wolfstreet.com/feed/"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "The Grumpy Economist (John Cochrane)",
+    "url": "https://johnhcochrane.blogspot.com/feeds/posts/default?alt=rss"
+  },
+  {
+    "category": "Substacks Global",
+    "name": "Free Systems",
+    "url": "https://freesystems.substack.com/feed"
+  },
+  {
+    "category": "Sem pasta",
+    "name": "All Articles on Seeking Alpha",
+    "url": "https://seekingalpha.com/feed.xml"
+  },
+  {
+    "category": "BACEN · Copom",
+    "name": "BACEN - Comunicados do Copom (decisão Selic)",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/comunicadoscopom"
+  },
+  {
+    "category": "BACEN · Copom",
+    "name": "BACEN - Relatório de Inflação",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/ri"
+  },
+  {
+    "category": "BACEN · Copom",
+    "name": "BACEN - Atas do Copom",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/atascopom"
+  },
+  {
+    "category": "BACEN · Geral",
+    "name": "BACEN - Relatório de Estabilidade Financeira (REF)",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/ref"
+  },
+  {
+    "category": "BACEN · Geral",
+    "name": "BACEN - Notícias",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias"
+  },
+  {
+    "category": "BACEN · Geral",
+    "name": "BACEN - Notas à imprensa",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa"
+  },
+  {
+    "category": "BACEN · Geral",
+    "name": "BACEN - Diário Eletrônico",
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/diarioeletronico"
+  },
+  {
+    "category": "FED · FOMC / Política Monetária",
+    "name": "FED - FOMC / Monetary Policy (press releases)",
+    "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
+  },
+  {
+    "category": "FED · Geral",
+    "name": "FED - Press Releases (todos)",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+    "category": "FED · Geral",
+    "name": "FED - Speeches",
+    "url": "https://www.federalreserve.gov/feeds/speeches.xml"
+  },
+  {
+    "category": "FED · Geral",
+    "name": "FED - Testimony",
+    "url": "https://www.federalreserve.gov/feeds/testimony.xml"
+  },
+  {
+    "category": "FED · Geral",
+    "name": "The Fed: DDP: Selected Interest Rates (H.15)",
+    "url": "https://www.federalreserve.gov/feeds/h15.xml"
+  },
+  {
+    "category": "Sem pasta",
+    "name": "ECB - European Central Bank",
+    "url": "https://www.ecb.europa.eu/rss/press.xml"
+  },
+  {
+    "category": "Sem pasta",
+    "name": "Investinglive RSS Breaking News Feed",
+    "url": "https://investinglive.com/feed"
+  },
+  {
+    "category": "Sem pasta",
+    "name": "Central bankers' speeches - english",
+    "url": "https://www.bis.org/doclist/cbspeeches.rss"
+  },
+  {
+    "category": "Sem pasta",
+    "name": "Earnings",
+    "url": "https://www.prnewswire.com/rss/financial-services-latest-news/earnings-list.rss"
+  }
+]
