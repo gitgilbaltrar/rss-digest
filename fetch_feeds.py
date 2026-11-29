@@ -3,6 +3,7 @@
 
 "Novo" = link que ainda não apareceu em nenhuma execução anterior (registro em data/seen.json),
 com data de publicação nas últimas 72 horas (24 horas na primeira execução).
+Cada item recebe um nível de prioridade (tier 1, 2 ou 3) calculado por priority.py.
 """
 import argparse
 import html
@@ -15,6 +16,8 @@ from pathlib import Path
 
 import feedparser
 import requests
+
+import priority
 
 ROOT = Path(__file__).resolve().parent
 MAX_AGE_HOURS = 72           # limite de idade para um item contar como novo
@@ -146,7 +149,7 @@ def main():
     cutoff = iso(now - timedelta(days=SEEN_RETENTION_DAYS))
     seen = {k: v for k, v in seen.items() if v >= cutoff}
 
-    items.sort(key=lambda i: i["published"] or "", reverse=True)
+    priority.annotate(items)  # nível 1, 2 ou 3 e ordenação por nível e data
     failed = [f for f in feed_status if f["status"] == "falha"]
     out = {
         "generated_at": iso(now),
@@ -155,6 +158,7 @@ def main():
         "feeds_total": len(feeds),
         "feeds_ok": len(feeds) - len(failed),
         "items_count": len(items),
+        "tier_counts": {str(t): sum(1 for i in items if i["tier"] == t) for t in (1, 2, 3)},
         "failed_feeds": failed,
         "feeds": feed_status,
         "items": items,
