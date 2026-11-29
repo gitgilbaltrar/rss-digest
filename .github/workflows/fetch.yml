@@ -2,7 +2,7 @@ name: Ler feeds RSS
 
 on:
   schedule:
-    - cron: "40 8 * * *"   # 05:40 em Brasília (UTC-3), antes do resumo das 06:36
+    - cron: "35 6 * * *"   # 03:35 em Brasília (UTC-3), antes do resumo das 04:36
   workflow_dispatch:        # permite rodar na mão pela aba Actions
 
 permissions:
