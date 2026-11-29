@@ -56,11 +56,6 @@
   },
   {
     "category": "OSINT",
-    "name": "USGS Significant Earthquakes, Past Week",
-    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
-  },
-  {
-    "category": "OSINT",
     "name": "Krebs on Security",
     "url": "https://krebsonsecurity.com/feed/"
   },
@@ -370,11 +365,6 @@
     "url": "https://freesystems.substack.com/feed"
   },
   {
-    "category": "Sem pasta",
-    "name": "All Articles on Seeking Alpha",
-    "url": "https://seekingalpha.com/feed.xml"
-  },
-  {
     "category": "BACEN · Copom",
     "name": "BACEN - Comunicados do Copom (decisão Selic)",
     "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/comunicadoscopom"
@@ -448,10 +438,5 @@
     "category": "Sem pasta",
     "name": "Central bankers' speeches - english",
     "url": "https://www.bis.org/doclist/cbspeeches.rss"
-  },
-  {
-    "category": "Sem pasta",
-    "name": "Earnings",
-    "url": "https://www.prnewswire.com/rss/financial-services-latest-news/earnings-list.rss"
   }
 ]
