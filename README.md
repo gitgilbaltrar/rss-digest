@@ -9,3 +9,13 @@ Lê os feeds de `feeds.json` todo dia às 05:02 (Brasília) pelo GitHub Actions 
 - `data/seen.json`: links já vistos, para não repetir itens de um dia para o outro.
 
 Para rodar fora do horário: aba **Actions** → **Ler feeds RSS** → **Run workflow**.
+
+## Envio ao Telegram
+
+Depois de montar o resumo, a tarefa do Claude grava o texto em `outbox/resumo.md` e faz push. O workflow **Enviar resumo ao Telegram** (`.github/workflows/telegram.yml`) roda a cada push nesse arquivo e manda o texto pelo bot com `send_telegram.py`: converte o Markdown para o HTML do Telegram, divide em mensagens de até 4000 caracteres e, se o Telegram recusar a formatação de uma parte, reenvia essa parte como texto puro.
+
+Configuração (uma vez): em **Settings** → **Secrets and variables** → **Actions**, crie os secrets `TELEGRAM_BOT_TOKEN` (token do bot, dado pelo @BotFather) e `TELEGRAM_CHAT_ID` (seu ID numérico). Antes do primeiro envio, mande `/start` ao bot no Telegram.
+
+Para reenviar o último resumo: aba **Actions** → **Enviar resumo ao Telegram** → **Run workflow**.
+
+Como o repositório é público, os resumos gravados em `outbox/` também ficam públicos.
