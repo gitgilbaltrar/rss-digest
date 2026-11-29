@@ -1,6 +1,6 @@
 # rss-digest
 
-Lê os feeds de `feeds.json` todo dia às 03:35 (Brasília) pelo GitHub Actions e grava em `data/latest.json` os itens novos desde a execução anterior. O resumo diário do Claude, às 04:36, lê esse arquivo.
+Lê os feeds de `feeds.json` todo dia às 05:02 (Brasília) pelo GitHub Actions e grava em `data/latest.json` os itens novos desde a execução anterior. O resumo diário do Claude, às 05:36, lê esse arquivo.
 
 - `feeds.json`: lista de feeds (categoria, nome, URL). Para incluir ou tirar um feed, edite este arquivo.
 - `fetch_feeds.py`: script de leitura (feedparser).
