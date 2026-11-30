@@ -1,6 +1,6 @@
 # rss-digest
 
-Lê os feeds de `feeds.json` todo dia às 05:02 (Brasília) pelo GitHub Actions e grava em `data/latest.json` os itens novos desde a execução anterior. O resumo diário do Claude, às 05:36, lê esse arquivo.
+Lê os feeds de `feeds.json` todo dia às 04:17 (Brasília) pelo GitHub Actions e grava em `data/latest.json` os itens novos desde a execução anterior. O resumo diário do Claude, às 05:36, lê esse arquivo.
 
 - `feeds.json`: lista de feeds (categoria, nome, URL). Para incluir ou tirar um feed, edite este arquivo.
 - `fetch_feeds.py`: script de leitura (feedparser).
@@ -12,10 +12,12 @@ Para rodar fora do horário: aba **Actions** → **Ler feeds RSS** → **Run wor
 
 ## Envio ao Telegram
 
-Depois de montar o resumo, a tarefa do Claude grava o texto em `outbox/resumo.md` e faz push. O workflow **Enviar resumo ao Telegram** (`.github/workflows/telegram.yml`) roda a cada push nesse arquivo e manda o texto pelo bot com `send_telegram.py`: converte o Markdown para o HTML do Telegram, divide em mensagens de até 4000 caracteres e, se o Telegram recusar a formatação de uma parte, reenvia essa parte como texto puro.
+A tarefa diária do Claude grava o resumo em `outbox/resumo.md` num ramo novo `claude/resumo-<data-hora>`. O workflow **Enviar resumo ao Telegram** (`.github/workflows/telegram.yml`) roda a cada push nesses ramos, manda o texto pelo bot com `send_telegram.py` e apaga o ramo. O script converte o Markdown para o HTML do Telegram, divide em mensagens de até 4000 caracteres e, se o Telegram recusar a formatação de uma parte, reenvia essa parte como texto puro.
 
-Configuração (uma vez): em **Settings** → **Secrets and variables** → **Actions**, crie os secrets `TELEGRAM_BOT_TOKEN` (token do bot, dado pelo @BotFather) e `TELEGRAM_CHAT_ID` (seu ID numérico). Antes do primeiro envio, mande `/start` ao bot no Telegram.
+Configuração (uma vez):
+- Em **Settings** → **Secrets and variables** → **Actions**, os secrets `TELEGRAM_BOT_TOKEN` (token do bot, dado pelo @BotFather) e `TELEGRAM_CHAT_ID` (seu ID numérico). Antes do primeiro envio, mande `/start` ao bot.
+- Na tarefa agendada do Claude, este repositório precisa estar entre os repositórios da tarefa, para que ela possa gravar os ramos `claude/`.
 
-Para reenviar o último resumo: aba **Actions** → **Enviar resumo ao Telegram** → **Run workflow**.
+Se um envio falhar, o ramo fica no repositório: aba **Actions** → a execução que falhou → **Re-run jobs**.
 
-Como o repositório é público, os resumos gravados em `outbox/` também ficam públicos.
+Como o repositório é público, os resumos ficam visíveis nos ramos até serem enviados e no histórico das execuções.

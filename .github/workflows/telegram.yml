@@ -1,13 +1,15 @@
 name: Enviar resumo ao Telegram
 
+# A tarefa diária do Claude grava o resumo em outbox/resumo.md num ramo novo
+# claude/resumo-<data-hora> (o único tipo de ramo em que ela pode gravar sem
+# permissão extra). Este workflow manda o arquivo ao Telegram e apaga o ramo.
 on:
   push:
-    branches: [main]
-    paths: ["outbox/resumo.md"]   # o resumo diário grava aqui
-  workflow_dispatch:               # reenviar o último resumo pela aba Actions
+    branches: ["claude/resumo-*"]
+  workflow_dispatch:               # reenviar à mão o outbox/resumo.md do ramo escolhido
 
 permissions:
-  contents: read
+  contents: write                  # para apagar o ramo depois do envio
 
 concurrency:
   group: telegram
@@ -29,3 +31,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python send_telegram.py outbox/resumo.md
+
+      - name: Apagar o ramo do resumo
+        if: startsWith(github.ref_name, 'claude/resumo-')
+        run: git push origin --delete "${{ github.ref_name }}"
