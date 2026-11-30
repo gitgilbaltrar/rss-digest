@@ -5,6 +5,16 @@
     "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   {
+    "category": "Notícias Global",
+    "name": "WSJ Economy",
+    "url": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+  },
+  {
+    "category": "Notícias Global",
+    "name": "WSJ US Business",
+    "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness"
+  },
+  {
     "category": "Notícias Brasil",
     "name": "Bloomberg Línea Brasil",
     "url": "https://www.bloomberglinea.com.br/arc/outboundfeeds/rss.xml"
@@ -73,6 +83,11 @@
     "category": "Geop. Energy",
     "name": "gCaptain",
     "url": "https://gcaptain.com/feed/"
+  },
+  {
+    "category": "Geop. Energy",
+    "name": "WSJ World News",
+    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
   },
   {
     "category": "Acadêmicos",

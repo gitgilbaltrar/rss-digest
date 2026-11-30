@@ -3,7 +3,7 @@
 
 "Novo" = link que ainda não apareceu em nenhuma execução anterior (registro em data/seen.json),
 com data de publicação nas últimas 72 horas (24 horas na primeira execução).
-Cada item recebe um nível de prioridade (tier 1, 2 ou 3) calculado por priority.py.
+Cada item recebe um tier pela pasta do feed (1, 2, "triagem", "leitura" ou "agenda"), calculado por priority.py.
 """
 import argparse
 import html
@@ -149,7 +149,7 @@ def main():
     cutoff = iso(now - timedelta(days=SEEN_RETENTION_DAYS))
     seen = {k: v for k, v in seen.items() if v >= cutoff}
 
-    priority.annotate(items)  # nível 1, 2 ou 3 e ordenação por nível e data
+    priority.annotate(items)  # tier pela pasta e ordenação por tier e data
     failed = [f for f in feed_status if f["status"] == "falha"]
     out = {
         "generated_at": iso(now),
@@ -158,7 +158,7 @@ def main():
         "feeds_total": len(feeds),
         "feeds_ok": len(feeds) - len(failed),
         "items_count": len(items),
-        "tier_counts": {str(t): sum(1 for i in items if i["tier"] == t) for t in (1, 2, 3)},
+        "tier_counts": priority.counts(items),
         "failed_feeds": failed,
         "feeds": feed_status,
         "items": items,
