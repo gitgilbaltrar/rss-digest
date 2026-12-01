@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T09:38:12Z",
- "previous_generated_at": "2026-11-30T09:31:13Z",
+ "generated_at": "2026-12-01T09:58:35Z",
+ "previous_generated_at": "2026-12-01T09:38:12Z",
  "first_run": false,
  "feeds_total": 91,
  "feeds_ok": 69,
- "items_count": 204,
+ "items_count": 11,
  "tier_counts": {
-  "1": 85,
-  "2": 72,
-  "triagem": 31,
-  "leitura": 1,
-  "agenda": 15
+  "1": 4,
+  "2": 2,
+  "triagem": 0,
+  "leitura": 0,
+  "agenda": 5
  },
  "failed_feeds": [
   {
@@ -128,32 +128,32 @@
   {
    "name": "WSJ Markets",
    "status": "ok",
-   "new_items": 28,
+   "new_items": 0,
    "newest_item": "2026-12-01T09:31:00Z"
   },
   {
    "name": "WSJ Economy",
    "status": "ok",
-   "new_items": 7,
+   "new_items": 0,
    "newest_item": "2026-12-01T05:14:00Z"
   },
   {
    "name": "WSJ US Business",
    "status": "ok",
-   "new_items": 27,
-   "newest_item": "2026-12-01T09:13:00Z"
+   "new_items": 1,
+   "newest_item": "2026-12-01T09:51:00Z"
   },
   {
    "name": "Bloomberg Línea Brasil",
    "status": "ok",
-   "new_items": 4,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:39:52Z"
   },
   {
    "name": "Brazil Journal",
    "status": "ok",
-   "new_items": 0,
-   "newest_item": "2026-11-30T09:50:00Z"
+   "new_items": 3,
+   "newest_item": "2026-12-01T09:50:00Z"
   },
   {
    "name": "IBGE - Agência de Notícias",
@@ -164,8 +164,8 @@
   {
    "name": "ActionForex",
    "status": "ok",
-   "new_items": 20,
-   "newest_item": "2026-12-01T09:05:01Z"
+   "new_items": 1,
+   "newest_item": "2026-12-01T09:48:43Z"
   },
   {
    "name": "FXStreet Forex & Commodities News",
@@ -175,14 +175,14 @@
   {
    "name": "Learn Forex Trading With Babypips.com",
    "status": "ok",
-   "new_items": 5,
+   "new_items": 0,
    "newest_item": "2026-12-01T01:38:00Z"
   },
   {
    "name": "Markets Feed",
    "status": "ok",
-   "new_items": 15,
-   "newest_item": "2026-12-01T09:20:02Z"
+   "new_items": 5,
+   "newest_item": "2026-12-01T09:50:02Z"
   },
   {
    "name": "Notícias | B3",
@@ -193,13 +193,13 @@
   {
    "name": "The Record from Recorded Future News",
    "status": "ok",
-   "new_items": 5,
+   "new_items": 0,
    "newest_item": "2026-12-01T09:00:00Z"
   },
   {
    "name": "bellingcat",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-12-01T09:13:09Z"
   },
   {
@@ -211,31 +211,31 @@
   {
    "name": "Oilprice.com",
    "status": "ok",
-   "new_items": 15,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:45:00Z"
   },
   {
    "name": "War on the Rocks",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T19:15:37Z"
   },
   {
    "name": "gCaptain",
    "status": "ok",
-   "new_items": 12,
+   "new_items": 0,
    "newest_item": "2026-11-30T21:29:16Z"
   },
   {
    "name": "WSJ World News",
    "status": "ok",
-   "new_items": 13,
-   "newest_item": "2026-12-01T02:00:00Z"
+   "new_items": 1,
+   "newest_item": "2026-12-01T08:19:00Z"
   },
   {
    "name": "Alpha Architect",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T11:02:08Z"
   },
   {
@@ -325,25 +325,25 @@
   {
    "name": "Marginal Revolution",
    "status": "ok",
-   "new_items": 4,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:16:23Z"
   },
   {
    "name": "A Wealth of Common Sense",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T13:00:27Z"
   },
   {
    "name": "Of Dollars And Data",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:15:33Z"
   },
   {
    "name": "The Big Picture (Barry Ritholtz)",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T11:15:17Z"
   },
   {
@@ -359,7 +359,7 @@
   {
    "name": "Econbrowser",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-12-01T02:38:31Z"
   },
   {
@@ -371,7 +371,7 @@
   {
    "name": "Mott Capital",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T23:23:08Z"
   },
   {
@@ -442,19 +442,19 @@
   {
    "name": "Noahpinion",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-12-01T02:07:08Z"
   },
   {
    "name": "Commodity Context",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T18:03:40Z"
   },
   {
    "name": "Prometheus Research",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T21:05:30Z"
   },
   {
@@ -511,13 +511,13 @@
   {
    "name": "Capital Flows and Asset Markets (Russell Clark)",
    "status": "ok",
-   "new_items": 2,
+   "new_items": 0,
    "newest_item": "2026-11-30T13:53:40Z"
   },
   {
    "name": "HFI Research",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-12-01T03:41:40Z"
   },
   {
@@ -539,13 +539,13 @@
   {
    "name": "TMT Breakout",
    "status": "ok",
-   "new_items": 3,
+   "new_items": 0,
    "newest_item": "2026-11-30T23:20:39Z"
   },
   {
    "name": "Wolf Street",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T21:00:05Z"
   },
   {
@@ -592,13 +592,13 @@
   {
    "name": "BACEN - Notas à imprensa",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T11:33:49Z"
   },
   {
    "name": "BACEN - Diário Eletrônico",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T03:00:00Z"
   },
   {
@@ -622,7 +622,7 @@
   {
    "name": "FED - Testimony",
    "status": "ok",
-   "new_items": 1,
+   "new_items": 0,
    "newest_item": "2026-11-30T22:00:00Z"
   },
   {
@@ -634,13 +634,13 @@
   {
    "name": "ECB - European Central Bank",
    "status": "ok",
-   "new_items": 3,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:00:00Z"
   },
   {
    "name": "Investinglive RSS Breaking News Feed",
    "status": "ok",
-   "new_items": 25,
+   "new_items": 0,
    "newest_item": "2026-12-01T08:40:39Z"
   },
   {
@@ -652,2042 +652,112 @@
  ],
  "items": [
   {
-   "published": "2026-12-01T09:31:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-   "summary": "Treasury yields rose on Tuesday following Monday’s U.S. equity rebound, which damped demand for safe-haven assets as expectations for further Fed rate hikes remained firm.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T09:13:00Z",
+   "published": "2026-12-01T09:51:00Z",
    "feed": "WSJ US Business",
    "category": "Notícias Global",
-   "title": "XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships",
-   "link": "https://www.wsj.com/business/autos/xpeng-seeks-to-monetize-self-driving-technology-with-robotaxi-partnerships-524d1267?mod=pls_whats_news_us_business_f",
-   "summary": "The Chinese electric-vehicle maker’s president said in an interview that it will be partnering with mobility platforms.",
+   "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+   "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=pls_whats_news_us_business_f",
+   "summary": "The acquisition would allow the French company to expand its water-technology business in Asia.",
    "tier": 1,
    "tier_reason": "pasta Notícias Global"
   },
   {
-   "published": "2026-12-01T09:08:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years",
-   "link": "https://www.wsj.com/business/earnings/asr-nederland-sees-ai-shrinking-workforce-by-15-over-three-years-a5fda6b1?mod=pls_whats_news_us_business_f",
-   "summary": "The insurer expects natural attrition to drive the headcount reduction as the wider use of AI and new technology boosts productivity.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T09:02:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
-   "summary": "Gold prices edged higher as investors awaited U.S. jobs data due later this week.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:54:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
-   "link": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f",
-   "summary": "The long-haul budget carrier had warned of a critical financial situation and its need for urgent short-term funding after being hit by soaring fuel costs following the outbreak of the Iran war.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:53:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "European Stock Indexes Higher as Industrials, Banks Gain",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
-   "summary": "European stock indexes rose at open amid broad market optimism. Banks, utilities and aerospace shares all gained.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:46:18Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Stock Market Today: Stock Futures Edge Up",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
-   "summary": "AI recovery looks set to continue",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:40:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
-   "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-   "summary": "Gilts climbed as investors expected the Bank of England to raise interest rates in December and in 2027 due to elevated energy inflation risk.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:39:52Z",
-   "feed": "Bloomberg Línea Brasil",
+   "published": "2026-12-01T09:50:00Z",
+   "feed": "Brazil Journal",
    "category": "Notícias Brasil",
-   "title": "Dólar em LatAm em 2027 dependerá do Fed, da situação fiscal e do risco global, diz UBS",
-   "link": "https://www.bloomberglinea.com.br/mercados/dolar-em-latam-em-2027-dependera-do-fed-da-situacao-fiscal-e-do-risco-global-diz-ubs/",
-   "summary": "A política monetária dos EUA é um fator chave para as moedas latino-americanas em relação ao dólar: se o Federal Reserve aumentar as taxas de juros enquanto os bancos centrais da região não o fizerem, algumas moedas poderão perder valor",
+   "title": "Big Bets e Vivo investem na Khal, que automatiza call centers com AI",
+   "link": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+   "summary": "A Khal – uma startup que ajuda grandes empresas a implementar agentes de AI em suas operações de call center – acaba de fechar sua primeira rodada, ganhando fôlego para acelerar seus esforços comerciais e desenvolver um modelo proprietário de AI. A rodada seed, de R$ 10 milhões, foi liderada pela gestora brasileira Big Bets e teve a participação da Vivo Ventures, Norte Ventures e Valutia.",
    "tier": 1,
    "tier_reason": "pasta Notícias Brasil"
   },
   {
-   "published": "2026-12-01T08:38:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Dollar Has Limited Scope to Extend Rally",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-   "summary": "The dollar fell. The currency is unlikely to extend its recent gains much further even if this week’s U.S. data keep expectations for further Federal Reserve interest rate rises intact, ING said.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T08:37:03Z",
-   "feed": "Bloomberg Línea Brasil",
+   "published": "2026-12-01T09:50:00Z",
+   "feed": "Brazil Journal",
    "category": "Notícias Brasil",
-   "title": "Frota de elétricos na América Latina cresce 73,5% e passa de 1,26 milhão",
-   "link": "https://www.bloomberglinea.com.br/2026/12/01/frota-de-eletricos-na-america-latina-cresce-735-e-passa-de-126-milhao/",
-   "summary": "Frota regional cresceu 73,5% desde o fim de 2025, segundo a Olacde, que projeta chegar a 1,5 milhão de unidades até dezembro. Região tem cerca de 40 mil pontos públicos de recarga, três quartos no Brasil, mas a distribuição ainda é desigual entre os países",
+   "title": "E se a criptografia acabar?",
+   "link": "https://braziljournal.com/e-se-a-criptografia-acabar",
+   "summary": "Os modelos de AI estão revolucionando a pesquisa na matemática – e para além dos debates acadêmicos, isso pode representar uma ameaça inédita para os métodos de criptografia que protegem desde as senhas na internet até sua conta bancária. Na semana passada, o presidente do Banco Central da Inglaterra, Andrew Bailey, disse que as empresas de AI deveriam ser “cautelosas” com relação ao lançamento…",
    "tier": 1,
    "tier_reason": "pasta Notícias Brasil"
   },
   {
-   "published": "2026-12-01T08:34:59Z",
-   "feed": "Bloomberg Línea Brasil",
+   "published": "2026-12-01T09:50:00Z",
+   "feed": "Brazil Journal",
    "category": "Notícias Brasil",
-   "title": "De Lima a Brasília: os líderes das capitais com maior índice de aprovação em LatAm",
-   "link": "https://www.bloomberglinea.com.br/internacional/de-lima-a-brasilia-os-lideres-das-capitais-com-maior-indice-de-aprovacao-em-latam/",
-   "summary": "Prefeita de Santo Domingo tem 57,1% de imagem favorável em pesquisa da CB Global Data de novembro. Celina Leão, de Brasília, registrou a maior alta e ficou em 3º lugar",
+   "title": "No leilão de baterias, o Governo reduziu os juros – mas não pra todo mundo",
+   "link": "https://braziljournal.com/no-leilao-de-baterias-o-governo-reduziu-os-juros-mas-nao-pra-todo-mundo",
+   "summary": "A expectativa no setor elétrico para o inédito leilão que vai contratar sistemas de armazenamento de energia nesta semana só não é maior do que a guerra nos bastidores às vésperas de sua realização. Faltando poucas dezenas de horas para o evento, diversos fornecedores nacionais e chineses de baterias se uniram para questionar uma redução na taxa de juros do BNDES para os projetos da licitação,…",
    "tier": 1,
    "tier_reason": "pasta Notícias Brasil"
   },
   {
-   "published": "2026-12-01T08:16:23Z",
-   "feed": "Marginal Revolution",
-   "category": "Substacks Global",
-   "title": "Who Benefits from Remote Work?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
-   "summary": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling […] The…",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T08:15:33Z",
-   "feed": "Of Dollars And Data",
-   "category": "Substacks Global",
-   "title": "What Income Makes You Rich? [2025 Latest Data]",
-   "link": "https://ofdollarsanddata.com/what-is-considered-rich/",
-   "summary": "Have you ever wondered what it really means to be rich? Is it a certain salary? A specific amount of assets ? A particular lifestyle? The answer to this question is subjective and dependent on your age, your education level, and where you live. For example, someone making $100,000 a year might be considered rich if they are 18 years old, but not if they are 50. Similarly, someone with a college…",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T07:05:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
-   "summary": "Oil prices rose Tuesday as traders weighed fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz against expectations of a global supply surplus.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T05:33:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
-   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806?mod=rss_markets_main",
-   "summary": "Optimism around the AI trade was tempered by the Anthropic chief executive’s call to limit the pace of AI model development.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T05:23:25Z",
-   "feed": "Marginal Revolution",
-   "category": "Substacks Global",
-   "title": "AI is about to expose you",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
-   "summary": "That is the title and theme of my latest Free Press column, here is one excerpt: Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to figure out problems they ought to think about a bit first, even […] The post AI is about to expose you appeared first on Marginal REVOLUTION .",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T05:14:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "AI Boom Continues to Drive Asia’s Factory Activity, But Confidence Weakens",
-   "link": "https://www.wsj.com/economy/ai-boom-continues-to-drive-asias-factory-activity-but-confidence-weakens-d1dba6f2?mod=rss_socialeconomyfeed",
-   "summary": "Supply-chain bottlenecks and cost pressures linked to the Middle East conflict weighed on business confidence.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T03:59:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "Australia’s Home-Price Slump Has a Lot Further to Run",
-   "link": "https://www.wsj.com/economy/australias-home-price-slump-has-a-lot-further-to-run-1191b2cb?mod=rss_socialeconomyfeed",
-   "summary": "The record collapse in Australian home prices since April is set to deepen in 2027.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T03:41:40Z",
-   "feed": "HFI Research",
-   "category": "Substacks Global",
-   "title": "(WCTW) Fact Checking The Oil Market",
-   "link": "https://www.hfir.com/p/wctw-fact-checking-the-oil-market",
-   "summary": "Let’s fact check the oil market:",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T02:38:31Z",
-   "feed": "Econbrowser",
-   "category": "Substacks Global",
-   "title": "Beware the Revisions, Canadian Tory Edition",
-   "link": "https://econbrowser.com/archives/2026/11/beware-the-revisions-canadian-tory-edition",
-   "summary": "Remember back in July, when Michael Chong said (Daily Commercial News): “A recession has been often defined as two consecutive quarters of negative growth, and so on that definition, Canada is in a recession.” I noted then that revisions could very easily erase the negative growth recorded in Q1, such that there were no consecutive […]",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T02:07:08Z",
-   "feed": "Noahpinion",
-   "category": "Substacks Global",
-   "title": "Humanity was hitting a wall before AI came",
-   "link": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
-   "summary": "We had to roll the dice one more time.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-12-01T02:00:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
-   "link": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_markets_main",
-   "summary": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T02:00:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "Many apartment landlords face debt costs that exceed their buildings’ rental income. That is troubling news for renters.",
-   "link": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_socialeconomyfeed",
-   "summary": "Many property owners face debt costs that exceed their buildings’ rental income, which puts pressure on landlords to raise rents.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T01:21:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Oil Gains Amid Supply Disruption Concerns",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
-   "summary": "Oil gained in early Asian trade, driven by ongoing tensions in the Middle East.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T01:14:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
-   "link": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed",
-   "summary": "Exports from Asia’s fourth-largest economy surpassed $1 trillion for the first time this year, propelled by continued strong demand for chips used in artificial intelligence in November.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T01:00:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
-   "link": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=pls_whats_news_us_business_f",
-   "summary": "Tehran is broadening its set of targets beyond tankers and cargo vessels to go after the nuts and bolts of the operation.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T00:25:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Opinion | Iran’s Currency Hits the Skids",
-   "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_markets_main",
-   "summary": "How many rials does it take to buy $1? Do you have three million?",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T00:14:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-   "link": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
-   "summary": "New findings point to risks for future systems, fueling broader concerns that AI might undermine the encryption that protects valuable data.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T00:11:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
-   "link": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed",
-   "summary": "Canada’s resource policy is focused on securing increased sales of oil and gas to Asia, with China as a key buyer, and transforming the forest sector to reduce its dependence on lumber sales to the U.S., the country’s energy minister said",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T00:10:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The Great Sugar Debate Spreading Through America’s Courts",
-   "link": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=pls_whats_news_us_business_f",
-   "summary": "A couple’s Costco run set off a legal chain reaction that has everyone debating whether a sweetener earned its sugar-free credentials.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T00:10:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
-   "link": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=pls_whats_news_us_business_f",
-   "summary": "As Nvidia faces inquiries over chip exports and affairs, its top lawyer finds himself defending the company he helped steer in Washington.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T23:25:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
-   "link": "https://www.wsj.com/opinion/trump-makes-a-strategic-play-for-central-asia-ed6b634a?mod=pls_whats_news_us_business_f",
-   "summary": "He will end 907 sanctions and upgrade defense cooperation with Azerbaijan, during President Aliyev’s visit.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T23:23:08Z",
-   "feed": "Mott Capital",
-   "category": "Substacks Global",
-   "title": "The S&P 500 Rally Faces a Major Test at 7,350",
-   "link": "https://mottcapitalmanagement.com/the-sp-500-rally-faces-a-major-test-at-7350/",
-   "summary": "Market and Stock Analysis: The S&P 500 faces significant resistance near 7,350 as a widening gap between implied and realized volatility suggests renewed market turbulence ahead of the December Fed meeting and CPI report. The post The S&P 500 Rally Faces a Major Test at 7,350 appeared first on Mott Capital Management .",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T23:20:39Z",
-   "feed": "TMT Breakout",
-   "category": "Substacks Global",
-   "title": "TMTB EOD Wrap",
-   "link": "https://www.tmtbreakout.com/p/tmtb-eod-wrap-d5e",
-   "summary": "Good afternoon.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T22:57:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-   "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_markets_main",
-   "summary": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend trading starting in January.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T22:57:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Opinion | An Affordable Housing Credit Warning",
-   "link": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main",
-   "summary": "United Fidelity failed amid defaults on multifamily home loans.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T22:13:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Energy & Utilities Roundup: Market Talk",
-   "link": "https://www.wsj.com/articles/energy-utilities-roundup-market-talk-3ae4c5c3?mod=pls_whats_news_us_business_f",
-   "summary": "Find insight on oil futures, Brookfield Renewable Partners, China Gas Holdings and more in the latest Market Talks covering Energy and Utilities.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T22:02:02Z",
-   "feed": "TMT Breakout",
-   "category": "Substacks Global",
-   "title": "TMTB Podcast Intel: ServiceNow (NOW) CEO Bill McDermott on the AI Headcount Test, Snowflake (SNOW) on AI Code Output, Bessemer’s Byron Deeter on Anthropic’s Pause, Funda on AI Demand, Simon Willison",
-   "link": "https://www.tmtbreakout.com/p/tmtb-podcast-intel-servicenow-now",
-   "summary": "TMTB Podcast Intel is produced by Ethmos, research agents that listen to every episode in TMTB’s coverage universe and write the briefs below.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T21:57:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Basic Materials Roundup: Market Talk",
-   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main",
-   "summary": "Find insight on AkzoNobel, Anglo American, Antofagasta and more in the latest Market Talks covering Basic Materials.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T21:57:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Basic Materials Roundup: Market Talk",
-   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=pls_whats_news_us_business_f",
-   "summary": "Find insight on AkzoNobel, Anglo American, Antofagasta and more in the latest Market Talks covering Basic Materials.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T21:53:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "U.S. Stocks Rise as AI Rebound Continues",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
-   "summary": "U.S. stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T21:28:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "SpaceX and Tesla Get Closer to a Merger",
-   "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-   "summary": "Plus, tech stocks rally and equities rise",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T21:05:30Z",
-   "feed": "Prometheus Research",
-   "category": "Substacks Global",
-   "title": "The Global Economy Still Says Expansion",
-   "link": "https://www.prometheus-macro.com/p/the-global-economy-still-says-expansion",
-   "summary": "Global Economic Monitor: 11.30.2026",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T21:00:05Z",
-   "feed": "Wolf Street",
-   "category": "Substacks Global",
-   "title": "Where’s the “Dollar Debasement Trade” Now? Hype Works until it Doesn’t. But Long-Term, there Are Real Issues",
-   "link": "https://wolfstreet.com/2026/11/30/wheres-the-dollar-debasement-trade-now-hype-works-until-it-doesnt-but-long-term-there-are-real-issues/",
-   "summary": "The trade has left people who jumped in late and didn’t get out in time with big losses, which is how it goes with trades that are widely hyped.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T20:44:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "U.S. Natural Gas Futures Decline on Mild Near-Term Weather",
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
-   "summary": "U.S. natural gas futures fell as weather forecasts point to mild weather for the next two weeks.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T20:35:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
-   "link": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a?mod=rss_markets_main",
-   "summary": "The company’s expansion is the latest move in a race among exchanges and brokerages to offer traders nonstop access to stocks.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T20:28:49Z",
-   "feed": "Bloomberg Línea Brasil",
-   "category": "Notícias Brasil",
-   "title": "Stellantis pode repensar projetos no Brasil, diz CEO sobre competitividade da indústria",
-   "link": "https://www.bloomberglinea.com.br/negocios/stellantis-pode-repensar-projetos-no-brasil-diz-ceo-sobre-competitividade-da-industria/",
-   "summary": "Para Herlander Zola, é “impossível” competir com os custos de montadoras chinesas, que vêm avançando de forma crescente no país",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Brasil"
-  },
-  {
-   "published": "2026-11-30T20:00:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Opinion | U.S. Firms in China, Watch Out",
-   "link": "https://www.wsj.com/opinion/u-s-firms-in-china-watch-out-485a8578?mod=pls_whats_news_us_business_f",
-   "summary": "Beijing asserts power to penalize companies for complying with foreign laws while outside China.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T19:20:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "U.S. Stocks Rise as Tech Stocks Keep Moving Higher",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-   "summary": "U.S. indexes extended last week’s gains, with the Nasdaq leading the way. Memory and chip makers were among the biggest gainers.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T19:04:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
-   "link": "https://www.wsj.com/business/retail/the-accidental-blockbuster-that-upended-watchmakings-boldest-brand-fc017fd4?mod=pls_whats_news_us_business_f",
-   "summary": "See how boutique Swiss watchmaker MB&F created an affordable timepiece for regular fans, only to see viral demand push its tiny operation to the limit.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T18:23:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Opinion | Who’s an ‘Accredited Investor’?",
-   "link": "https://www.wsj.com/opinion/whos-an-accredited-investor-0a1124ac?mod=rss_markets_main",
-   "summary": "A proposed SEC rule would qualify people by gauging their investment knowledge and not net worth.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T18:22:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
-   "link": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
-   "summary": "Traders are filling containers with the metal and sending it across the world where buyers pay more.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T18:05:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump",
-   "link": "https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f",
-   "summary": "Damien Bertrand will be promoted to chief executive officer of Louis Vuitton from deputy CEO, effective at the beginning of next year.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T18:03:40Z",
-   "feed": "Commodity Context",
-   "category": "Substacks Global",
-   "title": "OPEC Takes An Indefinite Breather",
-   "link": "https://www.commoditycontext.com/p/opec-takes-an-indefinite-breather",
-   "summary": "No mention of production targets and more delays in reassessing production baselines amidst challenging market realities and stubborn member politics.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T16:58:10Z",
-   "feed": "Marginal Revolution",
-   "category": "Substacks Global",
-   "title": "Monday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-   "summary": "1. “A study of classical concertgoers has revealed that over a quarter admit to “faking” their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even try to count the pages of music the violinist has left to play. And over 10 per […] The post Monday assorted links appeared first on Marginal REVOLUTION .",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T16:14:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "Canada’s Economy Grows Stronger-Than-Expected 2.2%",
-   "link": "https://www.wsj.com/economy/central-banking/canadas-economy-grows-stronger-than-expected-2-2-1834d749?mod=rss_socialeconomyfeed",
-   "summary": "Canada’s economy was more resilient than expected in the last quarter as household spending and building investment made up for fading exports and a bigger withdrawal from business inventories.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T16:10:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Opinion | Build Data Centers, But Think About Climate",
-   "link": "https://www.wsj.com/opinion/build-data-centers-but-think-about-climate-14005216?mod=pls_whats_news_us_business_f",
-   "summary": "We can meet the AI demand without locking ourselves into decades of additional fossil-fuel dependence.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T15:49:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "How an Independent Book Publisher Uses Romantasy to Take On the Industry Heavyweights",
-   "link": "https://www.wsj.com/business/media/independent-book-publisher-romantasy-strategy-907db322?mod=pls_whats_news_us_business_f",
-   "summary": "Family-owned Kensington Publishing has thrived in an industry dominated by a handful of giants.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T14:28:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Argentina’s YPF Greenlights $50 Billion LNG Project With Eni, XRG",
-   "link": "https://www.wsj.com/business/energy-oil/argentinas-ypf-greenlights-50-billion-lng-project-with-eni-xrg-ee4609a8?mod=pls_whats_news_us_business_f",
-   "summary": "The project will initially deliver 12 million metric tons a year of liquefied natural gas, before potentially rising to 18 million tons.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T13:53:40Z",
-   "feed": "Capital Flows and Asset Markets (Russell Clark)",
-   "category": "Substacks Global",
-   "title": "ARE SEMIS STILL A SHORT?",
-   "link": "https://www.russell-clark.com/p/are-semis-stil-a-short",
-   "summary": "Probably",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T13:36:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "It’s Beginning to Look a Lot Like Branded Holiday Rom-Coms",
-   "link": "https://www.wsj.com/cmo-today/its-beginning-to-look-a-lot-like-branded-holiday-rom-coms-51b19a87?mod=pls_whats_news_us_business_f",
-   "summary": "Plus, energy drinks have magically transformed into women’s wellness products.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T13:35:00Z",
-   "feed": "WSJ Economy",
-   "category": "Notícias Global",
-   "title": "German Inflation Falls Again, But Price Pressures Loom",
-   "link": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
-   "summary": "The inflation rate edged down in November following a steep decline in October, though price pressures are expected to pick up in the months ahead as the war in Iran keeps energy costs elevated.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T13:25:50Z",
-   "feed": "TMT Breakout",
-   "category": "Substacks Global",
-   "title": "TMTB Morning Wrap",
-   "link": "https://www.tmtbreakout.com/p/tmtb-morning-wrap-486",
-   "summary": "Good morning - hope everyone had a nice Thanksgiving.",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T13:00:27Z",
-   "feed": "A Wealth of Common Sense",
-   "category": "Substacks Global",
-   "title": "Talk Your Book: From Bonds to Buffers",
-   "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
-   "summary": "On today’s show we speak to Andrew Nelson of Innovator from Goldman Sachs Asset Management about the boom in structured product ETFs, how buffer ETFs were born, why income funds are in such high demand, how financial advisors are using these products with their clients, what’s coming next and more. The post Talk Your Book: From Bonds to Buffers appeared first on A Wealth of Common Sense. ...",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T12:45:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
-   "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
-   "summary": "Plus: SpaceX and Tesla close in on merger and importers prepare for new requirements coming next year.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T12:45:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
-   "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=pls_whats_news_us_business_f",
-   "summary": "Plus: SpaceX and Tesla close in on merger and importers prepare for new requirements coming next year.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T12:33:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
-   "link": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
-   "summary": "Advance, which houses the Newhouse family’s media empire, has been investing in live experiences for years.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T12:12:45Z",
-   "feed": "Marginal Revolution",
-   "category": "Substacks Global",
-   "title": "Will Everything Be Cracked?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked",
-   "summary": "From Andrew Curran: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop – convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on ‘Responsible (Non)Disclosure.’ […] The post Will…",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T12:00:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The Billionaire Oilman Who Is Winning Big Under Trump",
-   "link": "https://www.wsj.com/business/energy-oil/the-billionaire-oilman-who-is-winning-big-under-trump-6037a385?mod=pls_whats_news_us_business_f",
-   "summary": "Continental Resources’ Harold Hamm has leveraged his status as one of the president’s most influential advisers in the oil patch.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:59:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
-   "link": "https://www.wsj.com/business/c-suite/cloud-data-strategy-ai-agents-and-the-modern-cfo-9829ae50?mod=pls_whats_news_us_business_f",
-   "summary": "Snowflake CFO: ‘If it’s garbage in, it’s gonna be garbage out.’",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:56:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "New Tariffs Test U.S.-China Trade Truce",
-   "link": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887?mod=pls_whats_news_us_business_f",
-   "summary": "Plus, dinner delivery services are waiving fees, adding perks to gain market share.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:51:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance",
-   "link": "https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f",
-   "summary": "Microchip Technology plans to separate its data center solutions business into a new standalone company, a move it said is aimed at allowing the unit to accelerate its growth and compete more effectively.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:42:08Z",
-   "feed": "Capital Flows and Asset Markets (Russell Clark)",
-   "category": "Substacks Global",
-   "title": "WHY DON’T US EQUITIES GET CHEAP?",
-   "link": "https://www.russell-clark.com/p/why-dont-us-equities-get-cheap",
-   "summary": "Market valuations just keep rising",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T11:37:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
-   "link": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f",
-   "summary": "Targa Resources plans to acquire Kinetik Holdings in a cash-and-stock deal valued at $13.3 billion, including about $4.1 billion in debt.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:29:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Companies With Wide Moats Are the Holy Grail of Investing",
-   "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
-   "summary": "Plus, Mr. Huang goes to Washington.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T11:15:17Z",
-   "feed": "The Big Picture (Barry Ritholtz)",
-   "category": "Substacks Global",
-   "title": "10 Monday AM Reads",
-   "link": "https://ritholtz.com/2026/11/10-monday-am-reads-502/",
-   "summary": "My back-to-work, last day of November, morning reads: ​• Citadel Is Hedge Fund of the Year, Again. Is Ken Griffin Himself the Secret Sauce?: Risk magazine has crowned Citadel for at least the fourth time. It bought the public equities book of Situational Awareness, cut the risk by 80% and completed nearly 100 block trades… Read More The post 10 Monday AM Reads appeared first on The Big Picture .",
-   "tier": 1,
-   "tier_reason": "pasta Substacks Global"
-  },
-  {
-   "published": "2026-11-30T10:55:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
-   "link": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=pls_whats_news_us_business_f",
-   "summary": "",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T10:54:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
-   "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=pls_whats_news_us_business_f",
-   "summary": "Plus, conservatives win in Spain’s elections, and we look at the board ties complicating a potential SpaceX-Tesla merger.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T10:30:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
-   "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
-   "summary": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T10:30:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
-   "link": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
-   "summary": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T10:30:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-   "link": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
-   "summary": "Most directors have financial or personal bonds with Elon Musk, testing corporate independence in what would be the largest corporate tie-up ever.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-30T10:10:00Z",
-   "feed": "WSJ US Business",
-   "category": "Notícias Global",
-   "title": "MTU Aero Engines Sees Revenue Surging by 2030 on Aviation, Defense Demand",
-   "link": "https://www.wsj.com/business/earnings/mtu-aero-engines-sees-revenue-surging-by-2030-on-aviation-defense-demand-9842db77?mod=pls_whats_news_us_business_f",
-   "summary": "The company expects revenue to surge in the coming years as it capitalizes on significant growth opportunities stemming from strong demand in the aviation sector and high defense spending in Europe.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-29T21:38:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-   "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_markets_main",
-   "summary": "The deal, which would be the biggest ever, could come before the end of the year.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-11-29T10:00:00Z",
-   "feed": "WSJ Markets",
-   "category": "Notícias Global",
-   "title": "More Americans Are Aging Alone. Here’s How Four People Made It Less Daunting.",
-   "link": "https://www.wsj.com/economy/aging-alone-advice-seniors-c8f2c751?mod=rss_markets_main",
-   "summary": "Aging is more challenging when you’re doing it alone. We asked four solo agers for the creative ways they’re making it work.",
-   "tier": 1,
-   "tier_reason": "pasta Notícias Global"
-  },
-  {
-   "published": "2026-12-01T09:13:09Z",
-   "feed": "bellingcat",
-   "category": "OSINT",
-   "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
-   "link": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
-   "summary": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be able to add their answers to a map and build a streak by solving the challenges on the day […] The post The December Daily: Test Yourself With Our Geolocation Challenge appeared first…",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-12-01T09:05:01Z",
+   "published": "2026-12-01T09:48:43Z",
    "feed": "ActionForex",
    "category": "FX",
-   "title": "Eurozone PMI Manufacturing Hits 54-Month High as Germany Surges and France Slumps",
-   "link": "https://www.actionforex.com/live-comments/662610-eurozone-pmi-manufacturing-hits-54-month-high-as-germany-surges-and-france-slumps/",
-   "summary": "Eurozone PMI Manufacturing rose from 52.7 to 53.0 in November, reaching its highest level since May 2022. PMI Manufacturing Output climbed from 52.8 to 53.5, while employment growth accelerated to its strongest since May 2023. Although new order growth slowed to a four-month low, manufacturing conditions improved across seven of the eight surveyed economies, with […] The post Eurozone PMI…",
+   "title": "UK PMI Manufacturing Rises to 53.0, December BoE Hike “Practically Nailed On”",
+   "link": "https://www.actionforex.com/live-comments/662613-uk-pmi-manufacturing-rises-to-53-0-december-boe-hike-practically-nailed-on/",
+   "summary": "UK PMI Manufacturing rose from 52.8 to 53.0 in November, reaching a six-month high and marking the thirteenth consecutive month of improving operating conditions. Production growth accelerated to its strongest since August 2024, supported by rising domestic and overseas demand, AI-related investment and increased defense spending. New order growth reached a four-month high, although export […]…",
    "tier": 2,
    "tier_reason": "pasta FX"
   },
   {
-   "published": "2026-12-01T09:00:00Z",
-   "feed": "The Record from Recorded Future News",
-   "category": "OSINT",
-   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
-   "link": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
-   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-12-01T08:58:32Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Crypto Market Shakes Off Oversold Conditions",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662605-crypto-market-shakes-off-oversold-conditions/",
-   "summary": "Crypto market capitalisation rose 1% to $2.08T; a firm hold above $2.11T would break the sequence of lower highs. Bitcoin is at $60.5K, and its RSI is leaving oversold territory, but a “death cross” is looming. BTC lost 24.7% in November, the most since June 2022, and December has historically been a weak month. Market […] The post Crypto Market Shakes Off Oversold Conditions appeared first on…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T08:45:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
-   "summary": "Asia’s seaborne crude oil imports hit a record high of 28.40 million barrels daily last month, as shipments from the Middle East rebounded, data from Kpler cited by Reuters’ Clyde Russell has shown. The November 2026 total is up from 26.84 million barrels daily for October and from a previous high of 27.59 million barrels daily recorded for December 2025, the data showed. However, as Russell…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T08:00:53Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Gold Weakens Ahead of the Fed Meeting",
-   "link": "https://www.actionforex.com/contributors/technical-analysis/662598-gold-weakens-ahead-of-the-fed-meeting/",
-   "summary": "Gold fell to 3,613 USD per ounce on Tuesday. In early December, the balance of fundamental factors remains unfavourable for the precious metal. US Treasury yields are rising again, while the US Dollar Index has surged to a 20-month high. Expectations of further US interest rate hikes are weighing on investment demand for gold. Markets […] The post Gold Weakens Ahead of the Fed Meeting appeared…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T07:57:14Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Sunrise Market Commentary",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662596-sunrise-market-commentary-143/",
-   "summary": "Markets EUR/USD is testing 1.0882 technical support (62% retracement on 2025/26 rally). The pair yesterday already temporarily breached the floor to hit a new YtD low at 1.0864. A sustained break lower paves the way to the EUR/USD 1.05-area from a technical point of view. That’s the final buffer before full retracement (EUR/USD 1.0141). Two […] The post Sunrise Market Commentary appeared first on…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T07:30:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
-   "summary": "Iraq has made no plans to leave OPEC, the country’s oil ministry said, following reports that OPEC’s second-largest producer was considering going it alone, like the UAE, which left OPEC in May this year. These reports, the oil ministry in Baghdad said, “do not reflect the actual nature or outcome”, according to Reuters. The ministry’s statement also denied reports about the Iraqi government…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T07:07:02Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Euro Area Inflation in the Spotlight",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662594-euro-area-inflation-in-the-spotlight-2/",
-   "summary": "In focus today In the euro area, we will receive the November flash inflation data. Following the country releases, we track headline inflation at 3.7% y/y, 0.1 p.p. below our initial estimate. The downside surprise has been especially due to energy but also core inflation, which we expect to decline to 2.5% y/y. We also […] The post Euro Area Inflation in the Spotlight appeared first on…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T06:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
-   "summary": "Crude oil prices moved higher today as Iran stepped up attacks on tankers in the Strait of Hormuz, deepening fears of an extended export disruption. At the time of writing, Brent crude was trading at $91.91 per barrel, and West Texas Intermediate was changing hands for $83.70 per barrel. Both are still down from their October peaks but have recouped some of their losses since their November slump…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T05:13:39Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Silver Has Rebounded 14%, but What Would Turn a Relief Rally Into a Bullish Reversal?",
-   "link": "https://www.actionforex.com/action-insight/market-overview/662586-silver-has-rebounded-14-but-what-would-turn-a-relief-rally-into-a-bullish-reversal/",
-   "summary": "Silver's 14% rebound looks like a relief rally rather than a bullish reversal, because the expected Fed tightening path behind its decline has not reversed. A less aggressive Fed outlook is the fundamental test, while a break of 53.72 structural resistance, not 44.24, would provide the first serious technical evidence of a reversal. The post Silver Has Rebounded 14%, but What Would Turn a Relief…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T04:14:28Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Bitcoin Remains Vulnerable as Bears Threaten to Regain Control",
-   "link": "https://www.actionforex.com/contributors/technical-analysis/662582-bitcoin-remains-vulnerable-as-bears-threaten-to-regain-control/",
-   "summary": "Key Highlights Bitcoin attempted a recovery wave from $55,000 but faced hurdles. A key bearish trend line has formed with resistance at $62,800 on the 4-hour chart. Ethereum could resume its decline if it fails to stay above $1,550. The US ISM Manufacturing Index could decline slightly from 55.5 to 55.00 in Nov 2026. Bitcoin […] The post Bitcoin Remains Vulnerable as Bears Threaten to Regain…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T02:05:22Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "China RatingDog PMI Manufacturing Falls to 51.6 as Job Losses Return and Price Cuts Accelerate",
-   "link": "https://www.actionforex.com/live-comments/662579-china-ratingdog-pmi-manufacturing-falls-to-51-6-as-job-losses-return-and-price-cuts-accelerate/",
-   "summary": "China’s RatingDog PMI Manufacturing fell from 52.0 to 51.6 in November, its lowest level in three months. Nevertheless, the sector recorded its twelfth consecutive month of expansion, marking the longest period of improving manufacturing conditions since mid-2021. New order growth slowed to its weakest since August, while export order growth eased to a four-month low […] The post China RatingDog…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T02:01:52Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Japan PMI Manufacturing Rises to 53.6 as AI Demand Drives Export Surge",
-   "link": "https://www.actionforex.com/live-comments/662576-japan-pmi-manufacturing-rises-to-53-6-as-ai-demand-drives-export-surge/",
-   "summary": "Japan’s PMI Manufacturing rose from 53.3 to 53.6 in November, rebounding from October’s seven-month low and signaling a solid expansion well above the historical trend. Growth in production and new orders accelerated, supported by an increase in export orders at the third-fastest pace since January 2018. Manufacturers reported stronger demand from North America and Asia, […] The post Japan PMI…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T02:00:00Z",
+   "published": "2026-12-01T08:19:00Z",
    "feed": "WSJ World News",
    "category": "Geop. Energy",
-   "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
-   "link": "https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23?mod=rss_worldnews",
-   "summary": "A young doctor tries to keep her sanity while caring for refugees in Kenya. “How can I leave this place? These people need someone.”",
+   "title": "Israel, Qatar to Get Up to 500,000 U.S.-Made Chips Combined for AI Build-Out",
+   "link": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_worldnews",
+   "summary": "The U.S. ramped up semiconductor exports to the Middle East, with a Nvidia deal to build out AI infrastructure in Israel coming shortly after Washington approved sales of advanced chips to Qatar.",
    "tier": 2,
    "tier_reason": "pasta Geop. Energy"
   },
   {
-   "published": "2026-12-01T01:57:19Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Australia PMI Manufacturing Falls to 49.1, Weakest Since December 2024",
-   "link": "https://www.actionforex.com/live-comments/662572-australia-pmi-manufacturing-falls-to-49-1-weakest-since-december-2024/",
-   "summary": "Australia’s PMI Manufacturing fell from 49.6 to 49.1 in November, marking the third consecutive month of contraction and the weakest reading since December 2024. Production contracted at the sharpest pace in nearly two years as both domestic and overseas demand weakened. Subdued economic conditions, restrictive monetary policy and reduced client budgets contributed to the deterioration […] The…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:46:28Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "AUDUSD – Bears Regain Traction and Pressure Key Supports",
-   "link": "https://www.actionforex.com/contributors/technical-analysis/662565-audusd-bears-regain-traction-and-pressure-key-supports/",
-   "summary": "AUDUSD came under fresh pressure on Monday and fell to the lower side of near-term congestion, after Friday’s action faced strong upside rejection and formed long upper shadow on daily candle, as well as bull-trap at falling 10DMA that generated negative signal. Firm US dollar on hawkish Fed’s stance over monetary policy, continues to pressure […] The post AUDUSD – Bears Regain Traction and…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:45:39Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Doller Index – Bulls Hold Grip Ahead of US Labor Data, Fed",
-   "link": "https://www.actionforex.com/contributors/technical-analysis/662562-doller-index-bulls-hold-grip-ahead-of-us-labor-data-fed/",
-   "summary": "The dollar holds firm tone and is about to complete shallow correction from last week’s new peak (the highest since March 2025) at 104.45 to correction low at 103.46. Almost fully priced in Fed’s 25 basis points rate hike on Dec 8-9 policy meeting and hawkish tones from the US policymakers that keep in play […] The post Doller Index – Bulls Hold Grip Ahead of US Labor Data, Fed appeared first on…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:38:00Z",
-   "feed": "Learn Forex Trading With Babypips.com",
-   "category": "FX",
-   "title": "What JOLTS Reveals About the U.S. Labor Market",
-   "link": "https://www.babypips.com/news/explainer-what-jolts-reveals-about-the-us-labor-market-2026-12-01",
-   "summary": "JOLTS offers a look at labor demand, worker confidence, and wage pressure, giving traders clues about the Fed’s next moves.",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:36:00Z",
-   "feed": "Learn Forex Trading With Babypips.com",
-   "category": "FX",
-   "title": "EUR/USD Analysis for Dec. 1, 2026: Will Payrolls Push the Pair Below 1.0800?",
-   "link": "https://www.babypips.com/analysis/premium-strategy-2026-12-01-eurusd",
-   "summary": "EUR/USD tests channel support as dollar strength builds, while bullish divergence hints at a bounce. Can new data shift the outlook?",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:09:00Z",
-   "feed": "Learn Forex Trading With Babypips.com",
-   "category": "FX",
-   "title": "Chart Art: AUD/NZD Eyes Support Turned Resistance Ahead of AU GDP",
-   "link": "https://www.babypips.com/trading/chart-art-forex-audnzd-eyes-support-resistance-australia-gdp-2026-12-01",
-   "summary": "AUD/NZD recently fell through support around the 1.2300 mark and looks ready for a retest as it approaches the Fibs. Will Australia’s GDP push the pair back down?",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T01:02:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "How Spain’s Far-Right Vox Captured Young Voters",
-   "link": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
-   "summary": "Disillusioned young adults propelled the nationalist party to the brink of a coalition government.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T01:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-   "link": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-   "summary": "Back in September, the U.S. Federal Reserve announced a 0.25% rate hike to a target range of 3.75-4.00%, marking its first rate hike in three years thanks to surging inflation amid high energy prices. Overall U.S. energy prices were up more than 20% year-over-year in September, with the Iran and Ukraine wars leading to massive supply disruptions and Oil & Gas price spikes. Meanwhile, the latest…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T01:00:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
-   "link": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews",
-   "summary": "Tehran is broadening its set of targets beyond tankers and cargo vessels to go after the nuts and bolts of the operation.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T00:25:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Opinion | Iran’s Currency Hits the Skids",
-   "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_worldnews",
-   "summary": "How many rials does it take to buy $1? Do you have three million?",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T00:00:00Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Eco Data 12/1/26",
-   "link": "https://www.actionforex.com/economic-calendar/662320-eco-data-12-1-26/",
-   "summary": "The post Eco Data 12/1/26 appeared first on ActionForex .",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-12-01T00:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
-   "link": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
-   "summary": "Meteorological winter in the Northern Hemisphere begins Tuesday, and the good news is that an El Niño pattern is forecast to keep temperatures in parts of the US above their 30-year seasonal averages through the first half of December. The warmer outlook sent US natural gas futures for January delivery tumbling 4.6% on Friday to $3.491 per million British thermal units, extending a decline from…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T23:25:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
-   "link": "https://www.wsj.com/opinion/trump-makes-a-strategic-play-for-central-asia-ed6b634a?mod=rss_worldnews",
-   "summary": "He will end 907 sanctions and upgrade defense cooperation with Azerbaijan, during President Aliyev’s visit.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T23:12:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
-   "link": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
-   "summary": "Xi Jinping appears likely to host his North Korean counterpart in the coming days, at a time when the dictator is being courted by the U.S. and Russia.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T23:07:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Trump Administration Issues Blunt Warning About China Commercial Ties",
-   "link": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews",
-   "summary": "American businesses could face retaliation amid what U.S. agencies say is a deteriorating investment climate in China.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T23:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Big Oil Turns Electricity Supplier to Big Tech",
-   "link": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
-   "summary": "When a few years ago Big Oil majors decided to join the energy transition trend and diversify, the obvious choice was electricity. It didn’t work then. Big Oil’s solar and wind businesses, EV charging networks and battery ventures didn’t bring in as much money as expected. But electricity generation may—thanks to Big Tech. Earlier this month, EUobserver reported that European oil companies had…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T22:06:00Z",
-   "feed": "Learn Forex Trading With Babypips.com",
-   "category": "FX",
-   "title": "Financial & Forex Market Recap: Nov. 30, 2026",
-   "link": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30",
-   "summary": "A tech rebound and a firmer dollar marked the last day of November, with the S&P 500 up about 0.5%, gold and bitcoin lower, and traders looking ahead to a heavy U.S. jobs week.",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T22:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
-   "link": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
-   "summary": "The never-ending tug-of-war between U.S. corn farmers and small oil refiners over ethanol blending in fuels has intensified in recent weeks as the agricultural industry is pushing Congress to approve by the end of 2026 year-round sales of the E-15 fuel blend. Farmers seek greater utilization of their corn crop, expected to be the second-largest on record this year, with the potentially higher…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T21:30:00Z",
-   "feed": "The Record from Recorded Future News",
-   "category": "OSINT",
-   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-   "link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-   "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-11-30T21:29:16Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
-   "link": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/",
-   "summary": "The historic Great Lakes freighter Michipicoten is making its final voyage, more than two years after a catastrophic hull failure nearly sent the ship to the bottom of Lake Superior....",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T21:15:00Z",
-   "feed": "The Record from Recorded Future News",
-   "category": "OSINT",
-   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-   "link": "https://therecord.media/ghana-cyberattack-financial-system",
-   "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-11-30T21:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
-   "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
-   "summary": "The renewed Houthi ballistic missile and drone assaults on Saudi cities and territory have been raging for months, resulting in significant loss of blood and treasure for the Saudis, also as the Riyadh-backed government in Yemen struggles to maintain ground. On Monday a Houthi spokesman confirmed to Al Jazeera that the group has presented a peace proposal to end the conflict, with Oman mediating…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T20:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
-   "link": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
-   "summary": "Ever since 23 April 2013, the Federal Government of Iraq (FGI), based in Baghdad, has been determined to remove the last vestiges of independence from the semi-autonomous Kurdistan Regional Government (KRG) centred in Erbil, before rolling it into the rest of the country as just any other region. Until last week, the U.S. and its Western allies had managed to thwart all such attempts, but a week…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T20:00:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Opinion | U.S. Firms in China, Watch Out",
-   "link": "https://www.wsj.com/opinion/u-s-firms-in-china-watch-out-485a8578?mod=rss_worldnews",
-   "summary": "Beijing asserts power to penalize companies for complying with foreign laws while outside China.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T19:30:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
-   "summary": "An Iraqi government committee is seeking legal action against the Kurdistan Regional Government, four oil companies including Norway's DNO and Turkey's Genel Energy, and a son of former Kurdish leader Masoud Barzani, over oil it says was produced, moved and sold outside Baghdad's control. The state news agency INA carried the committee's six recommendations on Monday, a day before federal and…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T19:23:09Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
-   "link": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
-   "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T19:15:37Z",
-   "feed": "War on the Rocks",
-   "category": "Geop. Energy",
-   "title": "Bold Abroad, Guarded at Home: Understanding the Two Zelenskys",
-   "link": "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys/",
-   "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country.Western coverage often narrows the view to the battlefield — these pieces…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T19:09:13Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
-   "link": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
-   "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T19:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "China’s Push for Central Asian Connectivity Gains Speed",
-   "link": "https://oilprice.com/Energy/Energy-General/Chinas-Push-for-Central-Asian-Connectivity-Gains-Speed.html",
-   "summary": "A Eurasian Development Bank report details the rapid growth of connectivity between China and Central Asia in 2020-2025. The report, published November 19 and titled Central Asia’s Transport Links with China, states that 51 million tons of freight moved between Central Asia and the PRC by rail and road in 2025. Continued growth is projected in the coming years, enabled by steadily expanding…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T18:30:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
-   "summary": "The UK’s National Grid plans to invest $15.7 billion (£12 billion) in its electricity distribution business by 2033 to strengthen and expand the electricity network connections for more than 20 million UK residents. National Grid on Monday published its ED3 business plan for its Electricity Distribution (NGED) business, covering the price control period April 2028 to March 2033. The business plan…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T18:25:51Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Pirates Abandon Containership in Gulf of Aden, All Crew Safe",
-   "link": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
-   "summary": "The crew of a containership has regained control of their vessel after six armed pirates boarded and briefly hijacked the ship in the Gulf of Aden over the weekend, underscoring...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T18:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-   "summary": "Reuters cites several unnamed officials on Monday to say that Iraq is considering suspending its OPEC membership, or even mulling an exit from the group altogether, triggered by a fresh clash with Saudi Arabia over a production capacity review. Iraq wants its quota immediately revised higher, despite OPEC+ members having agreed to leave their production quotas unchanged for the first quarter of…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T17:47:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Israel Agrees to Let Trump’s International Force Into Gaza",
-   "link": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews",
-   "summary": "The move clears one hurdle—but progress on the president’s peace plan has been halting.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T17:30:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
-   "summary": "Niger will strip China National Petroleum Corporation of undeveloped oil fields in the Agadem block and penalize two of its subsidiaries, which the military government accuses of failing to return more than $5 billion in oil export earnings to Nigerien banks. Foreign Minister Bakary Yaou Sangaré told state television viewers on Saturday that CNPC Niger Petroleum, the SORAZ refinery and pipeline…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T17:00:00Z",
-   "feed": "Oilprice.com",
-   "category": "Geop. Energy",
-   "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
-   "link": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
-   "summary": "The boss of the global energy watchdog has warned that a harsh winter in Europe could drive energy bills “even higher” next year. Fatih Birol, the head of the International Energy Agency (IEA), said that the energy system is unlikely to “go back where it was” following the Iran war and its closure of the Strait of Hormuz, which has taken a hammer blow to global energy markets. Energy bills in the…",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T16:57:37Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
-   "link": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
-   "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T16:45:00Z",
-   "feed": "The Record from Recorded Future News",
-   "category": "OSINT",
-   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-   "link": "https://therecord.media/cyberattack-college-board-ai",
-   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-11-30T16:42:32Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
-   "link": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
-   "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T16:07:50Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "MSC Baltic III Wreck Removal Nears Completion in Newfoundland",
-   "link": "https://gcaptain.com/msc-baltic-iii-wreck-removal-nears-completion-in-newfoundland/",
-   "summary": "The lengthy salvage operation involving the grounded containership MSC Baltic III has reached a major milestone, with the final portion of the wreck now pulled ashore nearly 22 months after...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T15:55:00Z",
-   "feed": "The Record from Recorded Future News",
-   "category": "OSINT",
-   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-   "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-   "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-   "tier": 2,
-   "tier_reason": "pasta OSINT"
-  },
-  {
-   "published": "2026-11-30T15:34:12Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Damen and TUFFSEA join forces to bring Damen-designed HDPE workboats to the US market",
-   "link": "https://gcaptain.com/damen-and-tuffsea-join-forces-to-bring-damen-designed-hdpe-workboats-to-the-us-market/",
-   "summary": "Damen Shipyards Group and TUFFSEA have announced a partnership to bring Damen-designed HDPE workboats to the US market. Combining Damen’s established designs and engineering expertise with TUFFSEA’s construction capabilities, the...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T15:21:07Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
-   "link": "https://gcaptain.com/a-growing-aging-global-fleet-faces-a-new-era-of-shipping-disruption/",
-   "summary": "The world’s merchant fleet is expanding faster than demand for maritime transport, even as ships continue to age and geopolitical disruptions mask the risk of excess capacity, according to UN...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T15:19:17Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "ECB’s Lagarde Says Profit Margins Buffer Energy Shock, Wage Pressures Remain Contained",
-   "link": "https://www.actionforex.com/live-comments/662559-ecbs-lagarde-says-profit-margins-buffer-energy-shock-wage-pressures-remain-contained/",
-   "summary": "ECB President Christine Lagarde told the European Parliament today that the transmission of higher energy costs into broader inflation pressures has so far remained limited. While headline inflation accelerated from 3.8% to 4.0% in October and energy inflation rose from 19.0% to 21.0%, core inflation edged up only marginally from 2.5% to 2.6%. Lagarde noted […] The post ECB’s Lagarde Says Profit…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T15:13:18Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "NASDAQ-100 Hits Turbulence",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662552-nasdaq-100-hits-turbulence/",
-   "summary": "Strong corporate earnings and attractive valuations are helping stocks. AI technology’s problems have not gone away just because Nvidia has overcome its crisis. The stock market has buckled up as it passes through turbulence caused mainly by technology companies. The Nasdaq-100 posted its best weekly gain since April after a 10% slump the week before. […] The post NASDAQ-100 Hits Turbulence…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T15:12:29Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Sunset Market Commentary",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662556-sunset-market-commentary-1933/",
-   "summary": "Markets The latest national November inflation figures underscore the potential for a downside surprise to tomorrow’s EMU print. Italian HICP fell by 0.3% m/m, more than the 0.2% expected. That kept the yearly reading at 5.6% instead of accelerating to 5.7%, which would have been the quickest pace since July 2023. German inflation missed expectations […] The post Sunset Market Commentary appeared…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T15:02:56Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
-   "link": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
-   "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T14:56:36Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "UNCTAD Forecasts Zero Growth in Global Maritime Trade in 2026",
-   "link": "https://gcaptain.com/unctad-forecasts-zero-growth-in-global-maritime-trade-in-2026/",
-   "summary": "Global maritime trade is expected to record zero growth in 2026 as the war in the Middle East, disruptions to major shipping routes and mounting trade uncertainty weigh on the...",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T14:43:59Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Canada’s GDP Growth Surprises to the Upside in the Third Quarter",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662549-canadas-gdp-growth-surprises-to-the-upside-in-the-third-quarter/",
-   "summary": "The Canadian economy grew a solid pace in Q3-2026, rising 2.2% (q/q annualized), warmer than the consensus estimate (1.5% q/q). First quarter GDP growth was also revised higher from 3.3% to 4.1% q/q. Residential investment jumped by double digits (10.2% q/q annualized) for a second consecutive month. The gain was primarily driven by higher renovation […] The post Canada’s GDP Growth Surprises to…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T13:44:21Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Dollar Near 20-Month High as Fed Hike Bets Hold, AI Stocks Extend Rebound",
-   "link": "https://www.actionforex.com/action-insight/market-overview/662547-dollar-near-20-month-high-as-fed-hike-bets-hold-ai-stocks-extend-rebound/",
-   "summary": "Dollar strengthened broadly today, approaching a 20-month high as expectations of further Fed tightening remained firmly entrenched. The greenback’s advance came despite slightly lower US Treasury yields, suggesting that its underlying strength extends beyond immediate monetary policy repricing. Australian and New Zealand Dollars were the weakest performers, failing to benefit from a strong rally…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T13:38:43Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "Canada GDP Contracts -0.3% in September, Sharpest Decline Since December 2022",
-   "link": "https://www.actionforex.com/live-comments/662544-canada-gdp-contracts-0-3-in-september-sharpest-decline-since-december-2022/",
-   "summary": "Canada’s GDP growth fell from 0.0% mom to -0.3% mom in September, worse than expectations of -0.1% mom. The contraction was the largest since December 2022, with goods-producing industries shrinking -1.0% mom and services-producing industries remaining broadly unchanged for a third consecutive month. However, Statistics Canada’s advance estimate points to a 0.2% mom rebound in […] The post Canada…",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T12:59:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
-   "link": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
-   "summary": "Former Philippine President Rodrigo Duterte is one of the first current or former heads of state to stand trial at the ICC.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T12:42:00Z",
-   "feed": "Learn Forex Trading With Babypips.com",
-   "category": "FX",
-   "title": "The Hidden Cost of Trades You Never Took",
-   "link": "https://www.babypips.com/trading/psychology-the-hidden-cost-of-trades-you-never-took-2026-11-30",
-   "summary": "Ever watched a winning setup take off without you? Missed trades can quietly drain your results and confidence. Here are four ways to catch more valid setups.",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T12:25:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
-   "link": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews",
-   "summary": "The agreements include binding contracts for products and services, as well as export and re-export deals, Prince Abdulaziz bin Salman said Monday.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T12:17:52Z",
-   "feed": "ActionForex",
-   "category": "FX",
-   "title": "The Euro Is Drawn to $1.09 Like a Magnet",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662539-the-euro-is-drawn-to-1-09-like-a-magnet/",
-   "summary": "The defeat of the Socialists in Spain cuts both ways for EURUSD. The rally in stock indices is supporting the dollar, but fears have not gone away. The US dollar has closed higher for five weeks in a row and is starting a sixth with gains as well. The magnitude of the move is far […] The post The Euro Is Drawn to $1.09 Like a Magnet appeared first on ActionForex .",
-   "tier": 2,
-   "tier_reason": "pasta FX"
-  },
-  {
-   "published": "2026-11-30T11:36:49Z",
-   "feed": "gCaptain",
-   "category": "Geop. Energy",
-   "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
-   "link": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
-   "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays in building specialized Arctic vessels.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-30T09:39:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
-   "link": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
-   "summary": "The Chinese territory’s officials have taken hosting the crime-fighting event as a sign of international confidence in their work.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-11-29T05:10:00Z",
-   "feed": "WSJ World News",
-   "category": "Geop. Energy",
-   "title": "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85",
-   "link": "https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9?mod=rss_worldnews",
-   "summary": "The singer and songwriter, who wrote some of the group’s biggest hits and famously clashed with his bandmates, toured into his 80s.",
-   "tier": 2,
-   "tier_reason": "pasta Geop. Energy"
-  },
-  {
-   "published": "2026-12-01T08:40:39Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "RBA Governor Bullock sees significant growth slowdown as markets expect two rate cuts in 2027",
-   "link": "https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/",
-   "summary": "In her latest remarks, RBA Governor Michele Bullock highlighted persistent inflation concerns while acknowledging that economic growth is set to slow significantly. Markets have shifted towards a more dovish outlook for monetary policy, with traders now pricing in two rate cuts from the RBA next year following a significant softening in Australian PMIs and labour market data despite higher…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T08:08:12Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Gold remains rangebound near recent lows amid lack of catalysts as traders await US data and Fed decision",
-   "link": "https://investinglive.com/commodities/gold-remains-rangebound-near-recent-lows-amid-lack-of-catalysts-as-traders-await-us-data-and-fed-decision/",
-   "summary": "Gold is consolidating near the recent lows as the market lacks bullish catalysts, with traders awaiting the key US data and the FOMC decision next week. We’ve got a hawkish repricing recently as the stock market stabilised and growth concerns eased. That resulted in more US dollar strength and higher real yields, which are negative drivers for gold. As mentioned already, the fundamental backdrop…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T08:00:00Z",
-   "feed": "ECB - European Central Bank",
-   "category": "Sem pasta",
-   "title": "Piero Cipollone: Interview with The Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "summary": "",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T07:22:09Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "What are the main events for today?",
-   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-97/",
-   "summary": "EUROPEAN SESSION In the European session, the main highlight is the Eurozone CPI report. The HICP Y/Y is expected at 3.8% vs 4.0% prior, while the Core CPI Y/Y is seen at 2.6% vs 2.6% prior. The easing in headline inflation is widely expected given the significant drop in commodity prices in November. This is also what we will see with the US inflation data next week. Given the volatility and the…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T06:26:16Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming?",
-   "link": "https://investinglive.com/commodities/bitcoin-analysis-sellers-are-losing-ground-is-a-bottom-forming/",
-   "summary": "Bitcoin futures: Sellers are losing some ground, but can bulls build a bottom? The four-hour volume footprint reveals an encouraging change in Bitcoin's trading activity. Sellers failed to sustain lower prices, while the concentration of traded volume moved higher. I am watching $59,550 and the $61,500 to $62,270 region. Bitcoin futures are becoming increasingly interesting to me as a potential…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T05:21:37Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "FX option expiries for 1 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-1-december-10am-new-york-cut/",
-   "summary": "There are a couple of key expiry levels to take note of on the day, as highlighted in bold below. The first one is for EUR/USD at the 1.0900 level, with the strike sitting less than 10 pips away from the spot price. The overnight drop saw the pair fall to its lowest levels since April last year, as the dollar continues to cement a stronger position despite the better risk mood in broader markets.…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T04:49:03Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
-   "summary": "Headlines: Asian stocks find their feet as Wall Street optimism builds to start December The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022 Stocks chart of the day: S&P 500 rebound runs into a familiar wall as buyers face their next big test Gold chart of the day: Buyers are struggling to turn a bounce into a comeback Japan manufacturing activity picks up in…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T03:11:11Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Asian stocks find their feet as Wall Street optimism builds to start December",
-   "link": "https://investinglive.com/stocks/asian-stocks-find-their-feet-as-wall-street-optimism-builds-to-start-december/",
-   "summary": "Well, that didn't take too long. Perhaps a change in the calendar was all that markets needed to feel a little better about themselves. Asian stocks are now pushing higher today with the KOSPI leading the charge, up 3.0%, while the Nikkei is also gaining by 0.8% so far on the session. The optimism is feeding through to US futures as well, with S&P 500 futures up 0.4% and Nasdaq futures up 0.7% on…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T02:47:07Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Stocks chart of the day: S&P 500 rebound runs into a familiar wall as buyers face their next big test",
-   "link": "https://investinglive.com/technical-analysis/stocks-chart-of-the-day-s-p-500-rebound-runs-into-a-familiar-wall-as-buyers-face-their-next-big-test/",
-   "summary": "Well, dip buyers have had their fair share of fun since Thanksgiving but now comes the part where they have to prove that this is more than just a minor bounce. The S&P 500 has done remarkably well to recover from its November lows, where the decline stalled almost perfectly at the 61.8 Fib retracement level of the March to October rally near 6,890. But as we get into December trading, the…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T01:52:34Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022",
-   "link": "https://investinglive.com/forex/the-yuan-s-quiet-march-higher-continues-as-pboc-sets-strongest-fixing-since-july-2022/",
-   "summary": "It's not quite the loudest story in the FX market this year but it is worth taking notice of how far the Chinese yuan has come. The PBOC set the yuan mid-point rate at 6.7069 against the dollar today, being the strongest since 11 July 2022. And that's keeping USD/CNH on the heavier side to start December trading. As a reminder, the daily fixing determines the mid-point of the 2% trading band on…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T00:43:20Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Japan manufacturing activity picks up in November as export orders surge",
-   "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
-   "summary": "Japan November manufacturing PMI 53.6 Prior 53.3 The figure marks a slight bounce from October's seven-month low reading, continuing to signal a solid improvement in the health of the manufacturing sector and one that was much firmer than the historical trend. Of note, Japanese firms registered stronger increases in both sales and production on the month. However, capacity pressures are still…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T00:30:50Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Asia stock market open: Wall Street's tech rally fails to inspire much cheer for now",
-   "link": "https://investinglive.com/stocks/asia-stock-market-open-wall-street-s-tech-rally-fails-to-inspire-much-cheer-for-now/",
-   "summary": "Nikkei -0.4% KOSPI +0.1% ASX 200 +0.4% S&P 500 futures +0.1% It's not quite the follow through that dip buyers might have been hoping for to kick off December trading. The S&P 500 closed up 0.6% yesterday while the Nasdaq gained 1.4% but Asian equities are struggling to build on that momentum today. South Korean stocks had initially been the standout performers, with the KOSPI rising by as much…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-12-01T00:07:51Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Gold chart of the day: Buyers are struggling to turn a bounce into a comeback",
-   "link": "https://investinglive.com/technical-analysis/gold-chart-of-the-day-buyers-are-struggling-to-turn-a-bounce-into-a-comeback/",
-   "summary": "It's one thing to get in to buy the dip, but it's a whole other to really convince everyone else that the worst is over. And that's where gold buyers are finding themselves a little short at the moment. The precious metal continues to hold above $3,600 as we get into December trading, having managed a decent bounce from last week's test of the $3,500 mark. But in looking at the bigger picture,…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T23:44:42Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down",
-   "link": "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/",
-   "summary": "Japan October unemployment rate 2.4% vs 2.4% expected Prior 2.4% There's no surprise with the data but sometimes, no news is good news. And that will especially be the case for the BOJ as policymakers look to build a case for another rate hike later this month. The tight labour market should help to give workers some bargaining power when it comes to wage negotiations, which is what the central…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T23:35:43Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "US stocks: November was brutal for tech, less so for the rest of Wall Street",
-   "link": "https://investinglive.com/stocks/us-stocks-november-was-brutal-for-tech-less-so-for-the-rest-of-wall-street/",
-   "summary": "What a month it was for US stocks, eh? If you followed just the S&P 500 and Nasdaq, it definitely was quite a bruising month with the former having its worst month since March with the latter posting its worst November itself since 2008. Despite a late recovery following Thanksgiving, major equity indices in the US all finished the month lower. But really, it could've been much, much worse.…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T22:00:00Z",
-   "feed": "FED - Testimony",
-   "category": "FED · Geral",
-   "title": "Bowman, Supervision and Regulation",
-   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
-   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
-   "tier": "triagem",
-   "tier_reason": "pasta FED · Geral"
-  },
-  {
-   "published": "2026-11-30T21:41:29Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
-   "summary": "November ends: US stocks gain again as tech rebound gains steam Altman and Amodei both want a speed limit on AI. A look at who it protects WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price below MA target. Trump and Netanyahu have been talking about Iran European stocks…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T21:09:40Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "November ends: US stocks gain again as tech rebound gains steam",
-   "link": "https://investinglive.com/stock-market-update/november-ends-us-stocks-gain-again-as-tech-rebound-gains-steam/",
-   "summary": "Last Monday, Mike Wilson from Morgan Stanley wrote: \"This is the fat pitch we have patiently been waiting for, and we're not going to miss it ... Markets bottom on bad news and deleveraging. We have had a lot of both.\" Last week was the best week for stocks since April 2025 and this week started out strongly. S&P 500 +0.6% Nasdaq Comp +1.5% DJIA +0.15% Russell 2000 +0.25% Toronto TSX Comp +0.2%…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T20:59:50Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "In the AUDUSD, what level is key for traders?",
-   "link": "https://investinglive.com/technical-analysis/in-the-audusd-what-level-is-key-for-traders/",
-   "summary": "If I were to pick a level for the AUDUSD to be a key risk/bias defining level this week, what would it be? I like the 0.6592 level That level is the 50% of the move up from the April 2025 low. If you go back to the December 18, 2025, it was the swing low on that day. On November 23, 2026 the low price came in just above that level at 0.6597 but bounced higher from early buyers Today the low price…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T20:18:31Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Altman and Amodei both want a speed limit on AI. A look at who it protects",
-   "link": "https://investinglive.com/stocks/altman-and-amodei-both-want-a-speed-limit-on-ai-a-look-at-who-it-protects/",
-   "summary": "Sam Altman and Dario Amodei have both come out today with essays on the same theme: slow down superintelligence. OpenAI's piece is just out and is signed by Altman and Greg Brockman. It proposes \"evolving limits on how smart superintelligence becomes relative to people.\" It also says labs should have to prove their safeguards work before moving past each capability threshold. The yardstick is…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T20:01:54Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "WTI crude oil settles at $82.40. Sellers lean against the 100-bar MA on the 4-hour chart",
-   "link": "https://investinglive.com/commodities/wti-crude-oil-settles-at-82-40-sellers-lean-against-the-100-bar-ma-on-the-4-hour-chart/",
-   "summary": "WTI crude oil futures settled at $82.40 a barrel, down $0.68 or 0.82%. Crude gave up its earlier gains and ended November with its first monthly decline since June. The price is down nearly 20% on the month. The June decline was 20.2%. In October, crude oil rose 13.96%. Gulf exports pick up despite supply risks As Giuseppe Dellamotta noted earlier on investingLive, tensions around the Strait of…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T18:37:47Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price below MA target.",
-   "link": "https://investinglive.com/stocks/nvidia-board-reportedly-puts-major-changes-on-hold-as-gpu-rental-rates-fall-stock-price-below-ma-target/",
-   "summary": "Nvidia’s board is reportedly holding off on sweeping changes for now, according to Semafor, citing sources. The company had weighed expanding the board or replacing some directors after criticism of how it handled Jensen Huang’s ouster and return as CEO. Meanwhile, The Information reports that some Nvidia-powered servers are piling up, with sellers offering discounts and faster delivery.…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T18:35:56Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Trump and Netanyahu have been talking about Iran",
-   "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
-   "summary": "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda. That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck launch sites in Southern Iran. Ships are being hit daily and Iran's talk of breaking the blockade…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T17:52:35Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "European stocks close mostly lower as German inflation cools and the euro extends losses",
-   "link": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/",
-   "summary": "As London and European traders head home on the final trading day of November, the major indices are mixed. Germany’s DAX led the declines, while France’s CAC 40 and the UK’s FTSE 100 slipped. Spain’s IBEX 35 had been up as much as 1% after Sunday’s election, but most of that gain was gone by the close. Italy’s FTSE MIB also edged higher. Germany’s DAX −0.27% to 25,373.69 France’s CAC 40 −0.07%…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T16:53:49Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "USDCHF leads the majors as the 200-hour moving average turns into support",
-   "link": "https://investinglive.com/technical-analysis/usdchf-leads-the-majors-as-the-200-hour-moving-average-turns-into-support/",
-   "summary": "Swiss inflation surprised the SNB, but GDP missed estimates The Swiss National Bank held its policy rate at 0% in September. Since then, Swiss inflation has picked up, with headline CPI rising to 1.5% year over year in October from 1.0% in September. SNB Chairman Martin Schlegel said the increase was stronger than the central bank had expected. Vice Chairman Antoine Martin later said policymakers…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T16:40:10Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "USDCAD caught between hourly moving averages ahead of Friday’s jobs reports",
-   "link": "https://investinglive.com/technical-analysis/usdcad-caught-between-hourly-moving-averages-ahead-of-friday-s-jobs-reports/",
-   "summary": "Friday’s jobs reports are the fundamental focus Over the last month, the US labor market has looked firmer than Canada’s. US nonfarm payrolls rose by 165,000 in October, with unemployment at 4.1%. In Canada, employment fell by 4,700 and the unemployment rate rose to 6.7% from 6.5%. More recently, US initial jobless claims fell to 189,000, giving traders another sign that layoffs remain low. Both…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T15:40:25Z",
-   "feed": "Investinglive RSS Breaking News Feed",
-   "category": "Sem pasta",
-   "title": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
-   "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
-   "summary": "Production index 4.4 vs 15.4 prior New orders -1.0 vs 9.3 prior Shipments 11.7 vs 8.7 prior Capacity utilization 7.7 vs 13.7 prior Company outlook 3.3 vs 16.1 prior Outlook uncertainty 17.4 vs 7.4 prior Employment 11.6 vs 11.6 prior Hours worked 15.2 vs 10.1 prior Prices paid (raw materials) 41.7 vs 55.7 prior Prices received (finished goods) 29.4, little changed Wages and benefits 24.3 vs 20.8…",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T14:30:00Z",
-   "feed": "ECB - European Central Bank",
-   "category": "Sem pasta",
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "summary": "",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T11:33:49Z",
-   "feed": "BACEN - Notas à imprensa",
-   "category": "BACEN · Geral",
-   "title": "BC divulga Estatísticas Fiscais à imprensa",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21339/nota",
-   "summary": "Clique​ ​​​​​​​​ para acessar as Estatísticas Fiscais com os dados atualizados até outubro de 2026.​​",
-   "tier": "triagem",
-   "tier_reason": "pasta BACEN · Geral"
-  },
-  {
-   "published": "2026-11-30T10:00:00Z",
-   "feed": "ECB - European Central Bank",
-   "category": "Sem pasta",
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "summary": "",
-   "tier": "triagem",
-   "tier_reason": "pasta Sem pasta"
-  },
-  {
-   "published": "2026-11-30T03:00:00Z",
-   "feed": "BACEN - Diário Eletrônico",
-   "category": "BACEN · Geral",
-   "title": "BC - Diário Eletrônico - 30 novembro/2026",
-   "link": "https://www.bcb.gov.br/estabilidadefinanceira/diarioeletronico/?data=2026-11-30",
-   "summary": "O Diário Eletrônico do Banco Central é a publicação oficial do BCB por meio do qual são veiculados os atos relativos aos processos administrativos sancionadores.",
-   "tier": "triagem",
-   "tier_reason": "pasta BACEN · Geral"
-  },
-  {
-   "published": "2026-11-30T11:02:08Z",
-   "feed": "Alpha Architect",
-   "category": "Acadêmicos",
-   "title": "Noise Traders Matter! How Household Biases Show Up in Stock Prices",
-   "link": "https://alphaarchitect.com/household-biases-stock-prices/",
-   "summary": "Households own less than a fifth of Norway's stock market. In a new model, they account for far more of the cross-stock variation in price changes, and the most biased households do much of it. Noise Traders Matter! How Household Biases Show Up in Stock Prices was originally published at Alpha Architect . Please read the Alpha Architect disclosures at your convenience.",
-   "tier": "leitura",
-   "tier_reason": "pasta Acadêmicos"
-  },
-  {
-   "published": "2026-12-01T09:20:02Z",
+   "published": "2026-12-01T09:50:02Z",
    "feed": "Markets Feed",
    "category": "EXCHANGE",
-   "title": "Should You Buy Oracle Stock Before Dec. 14?",
-   "link": "https://www.nasdaq.com/articles/should-you-buy-oracle-stock-dec-14",
-   "summary": "Key PointsOracle's business has been growing at a fast rate, but investors have been more concerned about its debt load.",
+   "title": "What History Says Happens to Big IPOs in Their First Year -- and What It Means for SpaceX",
+   "link": "https://www.nasdaq.com/articles/what-history-says-happens-big-ipos-their-first-year-and-what-it-means-spacex",
+   "summary": "Key PointsSpaceX's IPO this summer set two records.",
    "tier": "agenda",
    "tier_reason": "pasta EXCHANGE"
   },
   {
-   "published": "2026-12-01T09:20:02Z",
+   "published": "2026-12-01T09:35:02Z",
    "feed": "Markets Feed",
    "category": "EXCHANGE",
-   "title": "Stocks Could Soon Get a Whole Lot Cheaper",
-   "link": "https://www.nasdaq.com/articles/stocks-could-soon-get-whole-lot-cheaper",
-   "summary": "Key PointsThe Fed is likely to raise rates at its next meeting, and there could be more increases next year.",
+   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
+   "link": "https://www.nasdaq.com/articles/warren-buffetts-berkshire-hathaway-holds-these-2-tech-stocks-should-you-buy-them",
+   "summary": "Key PointsWarren Buffett is better known for investments in financial stocks and consumer staples, but his former company's investments in Apple and Alphabet are notable.",
    "tier": "agenda",
    "tier_reason": "pasta EXCHANGE"
   },
   {
-   "published": "2026-12-01T09:15:02Z",
+   "published": "2026-12-01T09:30:09Z",
    "feed": "Markets Feed",
    "category": "EXCHANGE",
-   "title": "Prediction: This Is Where Nvidia Stock Will Go From Here",
-   "link": "https://www.nasdaq.com/articles/prediction-where-nvidia-stock-will-go-here",
-   "summary": "Key PointsNvidia's sales are growing fast, but its outlook for next quarter's margin is lower.",
+   "title": "FTSE 100 Edges Up Led By Miners",
+   "link": "https://www.nasdaq.com/articles/ftse-100-edges-led-miners",
+   "summary": "(RTTNews) - U.K. stocks traded higher on Tuesday as higher commodity prices lifted mining stocks.",
    "tier": "agenda",
    "tier_reason": "pasta EXCHANGE"
   },
   {
-   "published": "2026-12-01T09:11:10Z",
+   "published": "2026-12-01T09:26:02Z",
    "feed": "Markets Feed",
    "category": "EXCHANGE",
-   "title": "CAC 40 Modestly Higher Ahead Of Eurozone Inflation Data",
-   "link": "https://www.nasdaq.com/articles/cac-40-modestly-higher-ahead-eurozone-inflation-data",
-   "summary": "(RTTNews) - French stocks were moving higher on Tuesday after ending little changed in the previous session.",
+   "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+   "link": "https://www.nasdaq.com/articles/president-donald-trumps-investment-team-dumped-home-depot-september-and-purchased-shares",
+   "summary": "Key PointsThe president’s independent, third-party investment team has made roughly 30,000 trades since January 2025, including 751 in September.",
    "tier": "agenda",
    "tier_reason": "pasta EXCHANGE"
   },
   {
-   "published": "2026-12-01T09:01:02Z",
+   "published": "2026-12-01T09:22:02Z",
    "feed": "Markets Feed",
    "category": "EXCHANGE",
-   "title": "Intel Stock Fell Again in November. History Says What December Usually Brings.",
-   "link": "https://www.nasdaq.com/articles/intel-stock-fell-again-november-history-says-what-december-usually-brings",
-   "summary": "Key PointsIntel stock has shed about half its value since the end of September.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:55:42Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "DAX Edges Higher Led By Banks And Tech Stocks",
-   "link": "https://www.nasdaq.com/articles/dax-edges-higher-led-banks-and-tech-stocks",
-   "summary": "(RTTNews) - German stocks traded higher on Tuesday after a recovery in AI-related and semiconductor shares helped all three major U.S. indexes finish higher overnight.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:38:35Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Asian Shares Mixed Ahead Of Nvidia Chief's Testimony",
-   "link": "https://www.nasdaq.com/articles/asian-shares-mixed-ahead-nvidia-chiefs-testimony",
-   "summary": "(RTTNews) - Asian stocks turned in a mixed performance on Tuesday, struggling to build on Wall Street's overnight momentum as investors awaited Nvidia CEO Jensen Huang's scheduled testimony before the Senate Banking Committee on December 3 as well the release of U.S. nonfarm payr",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:34:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next.",
-   "link": "https://www.nasdaq.com/articles/bloom-energy-stock-has-dropped-least-10-4-last-5-decembers-history-says-what-came-next",
-   "summary": "Key PointsBloom's shares have lost at least 10% in five of its eight Decembers since going public.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:22:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.",
-   "link": "https://www.nasdaq.com/articles/black-friday-2026-spending-just-hit-record-high-3-stocks-buy-now-profit-trend",
-   "summary": "Key PointsBlack Friday sales climbed 6% year over year to a new record.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:20:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "The S&P 500 Correction Is No Surprise to Me. Here's Why I'm Not Worried About What Happens Next.",
-   "link": "https://www.nasdaq.com/articles/sp-500-correction-no-surprise-me-heres-why-im-not-worried-about-what-happens-next",
-   "summary": "Key PointsThe author learned to have a healthy skepticism about the stock market by living through the dot-com bubble and the global financial crisis.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T08:13:44Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Block Prices $2 Bln Senior Notes, $870 Mln Convertible Notes Offerings",
-   "link": "https://www.nasdaq.com/articles/block-prices-2-bln-senior-notes-870-mln-convertible-notes-offerings",
-   "summary": "(RTTNews) - Block, Inc. (XYZ), a financial technology company, on Tuesday announced the pricing of a $2 billion senior notes offering through a private placement.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T07:50:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
-   "link": "https://www.nasdaq.com/articles/wall-street-bank-just-declared-end-stock-market-correction-and-it-expects-new-record-end",
-   "summary": "Key PointsLower volume on the S&P 500 pullback indicated an end to the correction, according to Morgan Stanley.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T07:42:14Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Paragon Banking FY26 Profit Rises, Lifts Dividend; Warns On FY27 Net Margin; Buys IGF For £77.9 Mln",
-   "link": "https://www.nasdaq.com/articles/paragon-banking-fy26-profit-rises-lifts-dividend-warns-fy27-net-margin-buys-igf-ps779-mln",
-   "summary": "(RTTNews) - Paragon Banking Group PLC (PAG.L) on Tuesday reported higher profit in fiscal 2026 with increased net interest income, even as total income was lower than last year. Further, the firm lifted dividend.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T07:38:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
-   "link": "https://www.nasdaq.com/articles/warren-buffetts-successor-greg-abel-has-37-berkshire-hathaways-304-billion-portfolio",
-   "summary": "Key PointsApple and Alphabet together make up 37% of Berkshire's portfolio.",
-   "tier": "agenda",
-   "tier_reason": "pasta EXCHANGE"
-  },
-  {
-   "published": "2026-12-01T06:50:02Z",
-   "feed": "Markets Feed",
-   "category": "EXCHANGE",
-   "title": "Should You Buy Micron Stock Before Dec. 9?",
-   "link": "https://www.nasdaq.com/articles/should-you-buy-micron-stock-dec-9-0",
-   "summary": "Key PointsMicron's share buyback restrictions from the CHIPS Act are set to expire on Dec. 9.",
+   "title": "Moderna Stock Is Up More Than 700% in 12 Months. Where Will It Be in 5 Years?",
+   "link": "https://www.nasdaq.com/articles/moderna-stock-more-700-12-months-where-will-it-be-5-years",
+   "summary": "Key PointsModerna’s earnings and stock performance slipped in later stages of the pandemic due to its dependence on its coronavirus vaccine.",
    "tier": "agenda",
    "tier_reason": "pasta EXCHANGE"
   }
